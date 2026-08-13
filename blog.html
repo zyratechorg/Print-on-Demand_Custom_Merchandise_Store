@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ideas Worth Printing — PrintCraft Journal</title>
+    
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    
+    <!-- Google Fonts: Space Grotesk (Headings) + Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body data-theme="dark">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl navbar-glass">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-printer-fill"></i>
+                <span>Print<span class="text-primary-accent">Craft</span></span>
+            </a>
+            
+            <button class="navbar-toggler border-0 shadow-none text-body ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="bi bi-list fs-2"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2 mt-3 mt-xl-0">
+                    <a href="dashboard.html" class="btn btn-secondary-custom d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;" title="Seller Dashboard"><i class="bi bi-speedometer2"></i></a>
+                    <a href="#" id="rtlToggle" class="btn btn-secondary-custom d-flex align-items-center justify-content-center fw-bold" style="width: 40px; height: 40px; font-size: 0.8rem;" title="Toggle RTL">RTL</a>
+                    <a href="#" id="themeToggle" class="btn btn-secondary-custom d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;" title="Toggle Theme"><i class="bi bi-sun"></i></a>
+                    <a href="login.html" class="btn btn-primary-orange fw-semibold ms-2">Seller Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION: MAGAZINE EDITORIAL -->
+    <section class="hero-blog-magazine">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 fade-up">
+                    <div class="eyebrow-label">PRINTCRAFT JOURNAL</div>
+                    <h1 class="display-3 mb-4">
+                        Ideas, Inspiration & <span class="text-primary-accent">The Art of Making Things.</span>
+                    </h1>
+                    <p class="lead mb-4">
+                        Explore design inspiration, merchandise trends, printing guides, creator stories, and practical tips.
+                    </p>
+                    <a href="#featured" class="btn btn-primary-orange btn-lg px-4 py-3 fw-bold">Read Featured Breakdown <i class="bi bi-arrow-down ms-1"></i></a>
+                </div>
+
+                <div class="col-lg-6 fade-up" style="transition-delay: 0.1s;">
+                    <div class="glass-card p-3 position-relative">
+                        <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded border border-secondary w-100" style="max-height: 340px; object-fit: cover;" alt="Streetwear Design Journal Feature">
+                        <div class="position-absolute bottom-0 start-0 m-4 p-3 bg-primary-dark rounded border border-secondary shadow">
+                            <span class="badge bg-primary-accent text-white mb-2">FEATURED EDITION</span>
+                            <h6 class="mb-1 text-white">Vector Design Placement Secrets for Streetwear Brands</h6>
+                            <small class="text-secondary">Read time: 6 mins • By Alex Rivera</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW UNIQUE SECTION 1 (BLOG): FILTERABLE CATEGORY CHIPS -->
+    <section class="py-4 bg-secondary-dark border-top border-secondary">
+        <div class="container">
+            <div class="d-flex align-items-center gap-2 overflow-x-auto py-2">
+                <span class="text-secondary small fw-bold me-2">TOPICS:</span>
+                <button class="btn btn-primary-orange btn-sm rounded-pill px-3">All Articles</button>
+                <button class="btn btn-secondary-custom btn-sm rounded-pill px-3">Apparel Design</button>
+                <button class="btn btn-secondary-custom btn-sm rounded-pill px-3">Print Tech</button>
+                <button class="btn btn-secondary-custom btn-sm rounded-pill px-3">Store Growth</button>
+                <button class="btn btn-secondary-custom btn-sm rounded-pill px-3">Creator Stories</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW UNIQUE SECTION 2 (BLOG): EDITOR'S CHOICE DEEP-DIVE FEATURE -->
+    <section class="py-5" id="featured">
+        <div class="container py-5">
+            <div class="glass-card p-4 p-md-5">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 fade-up">
+                        <span class="badge bg-primary-accent text-white mb-3">EDITOR'S CHOICE</span>
+                        <h2 class="display-6 mb-3">How Minimalist Vector Typography Drives 80% of Streetwear Merchandise Revenue</h2>
+                        <p class="text-secondary mb-4">An in-depth analysis of typography kerning, color contrast ratios, and fabric selection for modern independent clothing lines.</p>
+                        
+                        <div class="p-3 bg-primary-dark rounded border-start border-primary mb-4" style="border-start-width: 4px !important;">
+                            <blockquote class="blockquote mb-0 fs-6 text-white italic">
+                                "The key to viral merchandise isn't complicated art; it's clean vector contrast placed thoughtfully on high-quality blank garments."
+                            </blockquote>
+                        </div>
+
+                        <div class="d-flex align-items-center justify-content-between pt-3 border-top border-secondary">
+                            <div class="d-flex align-items-center gap-3">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" class="rounded-circle" style="width: 45px; height: 45px; object-fit: cover;" alt="Author">
+                                <div>
+                                    <h6 class="mb-0">Alex Rivera</h6>
+                                    <small class="text-secondary">Lead Design Strategist</small>
+                                </div>
+                            </div>
+                            <span class="text-secondary small"><i class="bi bi-clock me-1"></i> 6 Min Read</span>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 fade-up" style="transition-delay: 0.1s;">
+                        <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded border border-secondary" alt="Editorial Graphic">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW UNIQUE SECTION 3 (BLOG): CREATOR CASE STUDY SPOTLIGHT -->
+    <section class="py-5 bg-secondary-dark border-top border-secondary">
+        <div class="container py-5">
+            <div class="text-center mb-5 fade-up">
+                <span class="eyebrow-label">CREATOR SUCCESS CASE STUDY</span>
+                <h2 class="display-6 mt-1">From Zero to $45,000 in 30 Days</h2>
+            </div>
+
+            <div class="glass-card p-4 p-md-5">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-7 fade-up">
+                        <span class="badge bg-secondary text-primary-accent mb-3">CASE STUDY #104</span>
+                        <h3>Studio X Hoodie Launch Breakdown</h3>
+                        <p class="text-secondary mb-4">Independent design studio Studio X launched a limited-run collection of custom hoodies using PrintCraft's automated print fulfillment. By leveraging pre-orders with zero upfront inventory cost, they generated over $45,000 in revenue in under 30 days.</p>
+                        
+                        <div class="row g-3 text-center">
+                            <div class="col-4">
+                                <div class="p-3 bg-primary-dark rounded border border-secondary">
+                                    <h4 class="text-primary-accent mb-0">1,850</h4>
+                                    <small class="text-secondary">Hoodies Sold</small>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="p-3 bg-primary-dark rounded border border-secondary">
+                                    <h4 class="text-primary-accent mb-0">$45.2K</h4>
+                                    <small class="text-secondary">Gross Revenue</small>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="p-3 bg-primary-dark rounded border border-secondary">
+                                    <h4 class="text-primary-accent mb-0">62%</h4>
+                                    <small class="text-secondary">Profit Margin</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5 fade-up" style="transition-delay: 0.1s;">
+                        <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded border border-secondary" alt="Custom Hoodie Case Study">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW UNIQUE SECTION 4 (BLOG): LATEST ARTICLES & DESIGN PLAYBOOKS GRID -->
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between mb-5 fade-up">
+                <div>
+                    <span class="eyebrow-label">LATEST ARTICLES & PLAYBOOKS</span>
+                    <h2 class="display-6 mt-1 mb-0">Fresh Printing Guides & Merchandise Growth Strategies</h2>
+                </div>
+                <a href="#" class="btn btn-secondary-custom mt-3 mt-md-0 fw-semibold">View All 48 Articles <i class="bi bi-arrow-right ms-1"></i></a>
+            </div>
+
+            <div class="row g-4">
+                <!-- Article Card 1 -->
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <div class="glass-card h-100 overflow-hidden d-flex flex-column justify-content-between border-hover-orange">
+                        <div>
+                            <div class="position-relative">
+                                <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=600&q=80" class="w-100" style="height: 220px; object-fit: cover;" alt="Pantone Color Printing Guide">
+                                <span class="badge bg-primary-dark border border-secondary text-primary-accent position-absolute top-0 start-0 m-3">Apparel Design</span>
+                            </div>
+                            <div class="p-4">
+                                <h5 class="fw-bold mb-2">5 Pantone Color Palette Rules for Crisp DTG Printing</h5>
+                                <p class="text-secondary small mb-3">Learn how to convert RGB digital artwork to CMYK profiles without losing color vibrancy or shadow contrast on cotton garments.</p>
+                            </div>
+                        </div>
+                        <div class="px-4 pb-4 pt-0 d-flex align-items-center justify-content-between text-secondary small border-top border-secondary pt-3 mt-auto">
+                            <span><i class="bi bi-person me-1"></i> Sarah Chen</span>
+                            <span><i class="bi bi-clock me-1"></i> 4 Min Read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article Card 2 -->
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.1s;">
+                    <div class="glass-card h-100 overflow-hidden d-flex flex-column justify-content-between border-hover-orange">
+                        <div>
+                            <div class="position-relative">
+                                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80" class="w-100" style="height: 220px; object-fit: cover;" alt="Ceramic Mug Sublimation">
+                                <span class="badge bg-primary-dark border border-secondary text-primary-accent position-absolute top-0 start-0 m-3">Print Tech</span>
+                            </div>
+                            <div class="p-4">
+                                <h5 class="fw-bold mb-2">Ceramic Mug Sublimation: Eliminating Heat Press Bleed</h5>
+                                <p class="text-secondary small mb-3">Master 360-degree full wrap mug printing with proper temperature control, silicone wraps, and dishwasher-safe coatings.</p>
+                            </div>
+                        </div>
+                        <div class="px-4 pb-4 pt-0 d-flex align-items-center justify-content-between text-secondary small border-top border-secondary pt-3 mt-auto">
+                            <span><i class="bi bi-person me-1"></i> Mark Vance</span>
+                            <span><i class="bi bi-clock me-1"></i> 5 Min Read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article Card 3 -->
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.2s;">
+                    <div class="glass-card h-100 overflow-hidden d-flex flex-column justify-content-between border-hover-orange">
+                        <div>
+                            <div class="position-relative">
+                                <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80" class="w-100" style="height: 220px; object-fit: cover;" alt="Eco Canvas Tote Printing">
+                                <span class="badge bg-primary-dark border border-secondary text-primary-accent position-absolute top-0 start-0 m-3">Store Growth</span>
+                            </div>
+                            <div class="p-4">
+                                <h5 class="fw-bold mb-2">Eco Tote Bag Printing: Water-Based Inks vs Vinyl Transfer</h5>
+                                <p class="text-secondary small mb-3">Why sustainable organic canvas tote bags are out-selling traditional polyester merchandise among Gen-Z e-commerce shoppers.</p>
+                            </div>
+                        </div>
+                        <div class="px-4 pb-4 pt-0 d-flex align-items-center justify-content-between text-secondary small border-top border-secondary pt-3 mt-auto">
+                            <span><i class="bi bi-person me-1"></i> Elena Rostova</span>
+                            <span><i class="bi bi-clock me-1"></i> 7 Min Read</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW UNIQUE SECTION 5 (BLOG): WEEKLY CREATOR NEWSLETTER DIGEST -->
+    <section class="py-5 bg-secondary-dark border-top border-secondary">
+        <div class="container py-5">
+            <div class="glass-card p-4 p-md-5 text-center fade-up mx-auto" style="max-width: 840px;">
+                <div class="badge bg-primary-dark p-3 rounded-circle text-primary-accent border border-secondary fs-2 mb-3 d-inline-flex align-items-center justify-content-center" style="width: 64px; height: 64px;">
+                    <i class="bi bi-envelope-open-fill"></i>
+                </div>
+                <h2 class="display-6 mb-3">Get Weekly Merchandise Secrets Delivered Free</h2>
+                <p class="text-secondary mb-4 mx-auto" style="max-width: 620px;">Join over 25,000 creators receiving curated printing techniques, store scaling teardowns, and free monthly vector asset bundles every Tuesday morning.</p>
+
+                <form class="row g-2 justify-content-center max-w-lg mx-auto mb-4" onsubmit="event.preventDefault(); alert('Subscribed to PrintCraft Creator Digest!');">
+                    <div class="col-sm-8">
+                        <input type="email" class="form-control form-control-glass py-3 px-4" placeholder="Enter your creator email address..." required>
+                    </div>
+                    <div class="col-sm-4">
+                        <button type="submit" class="btn btn-primary-orange w-100 py-3 fw-bold">Subscribe Free</button>
+                    </div>
+                </form>
+
+                <div class="d-flex align-items-center justify-content-center gap-4 text-secondary small flex-wrap">
+                    <span><i class="bi bi-check-circle-fill text-primary-accent me-1"></i> 100% Free Forever</span>
+                    <span><i class="bi bi-check-circle-fill text-primary-accent me-1"></i> Zero Spam Policy</span>
+                    <span><i class="bi bi-check-circle-fill text-primary-accent me-1"></i> 1-Click Unsubscribe</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-secondary-dark border-top border-secondary">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand mb-4 d-inline-flex" href="index.html">
+                        <i class="bi bi-printer-fill"></i>
+                        <span>Print<span class="text-primary-accent">Craft</span></span>
+                    </a>
+                    <p class="text-secondary mb-4">PrintCraft is a premium print-on-demand custom merchandise store empowering creators, artists, and e-commerce stores to design and sell custom t-shirts, ceramic mugs, and tote bags.</p>
+                    <!-- Social Media Icons -->
+                    <div class="d-flex align-items-center gap-2 mt-3">
+                        <a href="https://instagram.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="https://youtube.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="https://twitter.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="X (Twitter)"><i class="bi bi-twitter-x"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="Facebook"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-4">Products</h5>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-2"><a href="services.html" class="text-secondary">Custom T-Shirts</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-secondary">Ceramic Mugs</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-4">Creator Hub</h5>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-2"><a href="dashboard.html" class="text-secondary">Seller Dashboard</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h5 class="mb-4">Newsletter</h5>
+                    <form class="d-flex gap-2 mb-3">
+                        <input type="email" class="form-control form-control-glass" placeholder="Enter your email">
+                        <button class="btn btn-primary-orange" type="button">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-top border-secondary mt-5 pt-4 text-center">
+                <p class="text-secondary small mb-0">&copy; 2026 PrintCraft Merchandise Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

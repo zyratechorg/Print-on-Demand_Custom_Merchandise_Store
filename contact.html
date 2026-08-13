@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Let's Create Together — PrintCraft Store</title>
+    
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    
+    <!-- Google Fonts: Space Grotesk (Headings) + Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body data-theme="dark">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl navbar-glass">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-printer-fill"></i>
+                <span>Print<span class="text-primary-accent">Craft</span></span>
+            </a>
+            
+            <button class="navbar-toggler border-0 shadow-none text-body ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="bi bi-list fs-2"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2 mt-3 mt-xl-0">
+                    <a href="dashboard.html" class="btn btn-secondary-custom d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;" title="Seller Dashboard"><i class="bi bi-speedometer2"></i></a>
+                    <a href="#" id="rtlToggle" class="btn btn-secondary-custom d-flex align-items-center justify-content-center fw-bold" style="width: 40px; height: 40px; font-size: 0.8rem;" title="Toggle RTL">RTL</a>
+                    <a href="#" id="themeToggle" class="btn btn-secondary-custom d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;" title="Toggle Theme"><i class="bi bi-sun"></i></a>
+                    <a href="login.html" class="btn btn-primary-orange fw-semibold ms-2">Seller Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION: INTERACTIVE CREATIVE COLLABORATION -->
+    <section class="hero-contact-collab">
+        <div class="container position-relative z-index-2">
+            <div class="row align-items-center g-5">
+                <!-- Left Column: Content & Direct Channels -->
+                <div class="col-lg-6 fade-up">
+                    <div class="eyebrow-label">DIRECT CREATIVE STUDIO CONTACT</div>
+                    <h1 class="display-3 mb-4">
+                        Have an Idea?<br><span class="text-primary-accent">Let's Put It in Print.</span>
+                    </h1>
+                    <p class="lead mb-4">
+                        Whether you're launching an independent streetwear brand, ordering custom merchandise for an event, or integrating your e-commerce storefront, our print specialists are here to bring your vision to life.
+                    </p>
+
+                    <!-- Direct Contact Cards Grid -->
+                    <div class="row g-3 mb-4">
+                        <div class="col-sm-6">
+                            <div class="p-3 bg-primary-dark rounded border border-secondary d-flex align-items-center gap-3">
+                                <i class="bi bi-envelope-paper-fill text-primary-accent fs-3"></i>
+                                <div>
+                                    <small class="text-secondary d-block">DIRECT EMAIL</small>
+                                    <strong class="text-white">studio@printcraft.com</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="p-3 bg-primary-dark rounded border border-secondary d-flex align-items-center gap-3">
+                                <i class="bi bi-telephone-fill text-primary-accent fs-3"></i>
+                                <div>
+                                    <small class="text-secondary d-block">STUDIO PHONE</small>
+                                    <strong class="text-white">+1 (800) 555-PRINT</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center gap-3">
+                        <a href="#inquiry-form" class="btn btn-primary-orange btn-lg px-4 py-3 fw-bold">Send Direct Inquiry <i class="bi bi-arrow-down ms-1"></i></a>
+                        <span class="text-secondary small"><i class="bi bi-clock-history text-primary-accent me-1"></i> Avg Reply: 45 Mins</span>
+                    </div>
+                </div>
+
+                <!-- Right Column: Studio Image & Floating Glass Badges -->
+                <div class="col-lg-6 fade-up" style="transition-delay: 0.1s;">
+                    <div class="glass-card p-3 position-relative">
+                        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded border border-secondary w-100" style="max-height: 420px; object-fit: cover;" alt="PrintCraft Studio Workshop">
+                        
+                        <!-- Floating Badge 1: Live Line -->
+                        <div class="position-absolute top-0 end-0 m-4 p-2 px-3 bg-primary-dark rounded-pill border border-secondary shadow-lg d-flex align-items-center gap-2">
+                            <span class="spinner-grow spinner-grow-sm text-success" role="status"></span>
+                            <span class="small text-white fw-bold">Print Lines ONLINE</span>
+                        </div>
+
+                        <!-- Floating Badge 2: Pantone Certification -->
+                        <div class="position-absolute bottom-0 start-0 m-4 p-3 bg-primary-dark rounded border border-secondary shadow d-flex align-items-center gap-3">
+                            <i class="bi bi-shield-check text-primary-accent fs-3"></i>
+                            <div>
+                                <h6 class="mb-0 text-white">Pantone® Color Accuracy Guarantee</h6>
+                                <small class="text-secondary">300 DPI Direct-to-Garment Vector Precision</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEDICATED INQUIRY FORM SECTION -->
+    <section class="py-5 bg-secondary-dark border-top border-secondary" id="inquiry-form">
+        <div class="container py-4">
+            <div class="glass-card p-4 p-md-5">
+                <div class="text-center mb-5 fade-up">
+                    <span class="eyebrow-label">START A PROJECT</span>
+                    <h2 class="display-6 mt-1">Send Us Your Custom Merchandise Details</h2>
+                    <p class="text-secondary mx-auto" style="max-width: 600px;">Fill out the form below and our master print team will generate a custom quote and digital artwork proof.</p>
+                </div>
+
+                <form onsubmit="event.preventDefault(); alert('Thank you! Your inquiry has been submitted. Our master print team will contact you within 45 minutes.');">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <label class="form-label text-secondary small fw-bold">YOUR FULL NAME</label>
+                            <input type="text" class="form-control form-control-glass py-3" placeholder="e.g. Sarah Jenkins" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-secondary small fw-bold">BUSINESS / EMAIL ADDRESS</label>
+                            <input type="email" class="form-control form-control-glass py-3" placeholder="sarah@brand.com" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-secondary small fw-bold">PRIMARY MERCHANDISE TYPE</label>
+                            <select class="form-select form-control-glass py-3">
+                                <option>Custom Apparel & T-Shirts (240 GSM)</option>
+                                <option>Ceramic Mugs & Drinkware (360° Wrap)</option>
+                                <option>Canvas Tote Bags & Accessories</option>
+                                <option>Full Storefront Integration & White-Label</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-secondary small fw-bold">ESTIMATED QUANTITY</label>
+                            <select class="form-select form-control-glass py-3">
+                                <option>1 - 10 Units (Sample / On-Demand)</option>
+                                <option>11 - 50 Units (Small Drop)</option>
+                                <option>51 - 200 Units (Bulk Retail)</option>
+                                <option>200+ Units (Enterprise Custom Order)</option>
+                            </select>
+                        </div>
+
+                        <div class="col-12">
+                            <label class="form-label text-secondary small fw-bold">PROJECT & ARTWORK SPECIFICATIONS</label>
+                            <textarea class="form-control form-control-glass" rows="4" placeholder="Describe your design artwork, placement preferences, or store integration goals..." required></textarea>
+                        </div>
+
+                        <div class="col-12 text-center mt-4">
+                            <button type="submit" class="btn btn-primary-orange btn-lg px-5 py-3 fw-bold">Submit Custom Project Inquiry <i class="bi bi-send-fill ms-2"></i></button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- STUDIO MAP LOCATION SECTION -->
+    <section class="py-5 bg-secondary-dark border-top border-secondary" id="studio-map">
+        <div class="container py-4">
+            <div class="text-center mb-5 fade-up">
+                <span class="eyebrow-label">FIND OUR PRINT STUDIO</span>
+                <h2 class="display-6 mt-1">Visit Our Global Headquarters & Print Lab</h2>
+                <p class="text-secondary mx-auto" style="max-width: 600px;">Located in the heart of Los Angeles fashion & art district. Walk-in consultations available by appointment.</p>
+            </div>
+
+            <div class="row g-4 align-items-center">
+                <!-- Map Column -->
+                <div class="col-lg-8 fade-up">
+                    <div class="glass-card p-2 position-relative overflow-hidden rounded-4">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d52904.53696884606!2d-118.28383824248408!3d34.04071301476313!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2c75ddc27da13%3A0xe22fdf6f254608f4!2sLos%20Angeles%2C%20CA!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" width="100%" height="420" style="border:0; border-radius: 12px; filter: grayscale(90%) invert(92%) contrast(85%);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+                <!-- Studio Info Column -->
+                <div class="col-lg-4 fade-up" style="transition-delay: 0.1s;">
+                    <div class="glass-card p-4 h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="badge bg-primary-accent text-white mb-3">LOS ANGELES HQ</span>
+                            <h4 class="mb-3 text-white">PrintCraft Flagship Studio</h4>
+                            
+                            <div class="d-flex align-items-start gap-3 mb-3">
+                                <i class="bi bi-geo-alt-fill text-primary-accent fs-5 mt-1"></i>
+                                <div>
+                                    <strong class="text-white d-block">Studio Address</strong>
+                                    <small class="text-secondary">742 Printcraft Way, Fashion District<br>Los Angeles, CA 90015, United States</small>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-start gap-3 mb-3">
+                                <i class="bi bi-clock-fill text-primary-accent fs-5 mt-1"></i>
+                                <div>
+                                    <strong class="text-white d-block">Operating Hours</strong>
+                                    <small class="text-secondary">Mon - Fri: 8:00 AM - 6:00 PM PST<br>Sat: 9:00 AM - 2:00 PM PST (Lab Only)</small>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-start gap-3 mb-4">
+                                <i class="bi bi-car-front-fill text-primary-accent fs-5 mt-1"></i>
+                                <div>
+                                    <strong class="text-white d-block">Visitor Parking</strong>
+                                    <small class="text-secondary">Free visitor parking available behind Main Gate B.</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="https://maps.google.com" target="_blank" class="btn btn-primary-orange w-100 py-3 fw-bold"><i class="bi bi-box-arrow-up-right me-2"></i> Get Studio Directions</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL MEDIA & COMMUNITY CHANNELS SECTION -->
+    <section class="py-5" id="social-connect">
+        <div class="container py-4">
+            <div class="text-center mb-5 fade-up">
+                <span class="eyebrow-label">STAY CONNECTED</span>
+                <h2 class="display-6 mt-1">Follow Our Print Journey Across Social Media</h2>
+                <p class="text-secondary mx-auto" style="max-width: 600px;">Join our 300,000+ creator community for daily print inspiration, tutorials, and behind-the-scenes studio drops.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Instagram -->
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <a href="https://instagram.com" target="_blank" class="text-decoration-none">
+                        <div class="glass-card p-4 h-100 d-flex align-items-center gap-3 border-hover-orange">
+                            <div class="p-3 bg-primary-dark rounded-circle border border-secondary text-primary-accent fs-2">
+                                <i class="bi bi-instagram"></i>
+                            </div>
+                            <div>
+                                <h5 class="mb-1 text-white">Instagram</h5>
+                                <small class="text-secondary d-block">@printcraft_studio</small>
+                                <span class="badge bg-secondary text-primary-accent mt-2">250K+ Followers</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- YouTube -->
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.05s;">
+                    <a href="https://youtube.com" target="_blank" class="text-decoration-none">
+                        <div class="glass-card p-4 h-100 d-flex align-items-center gap-3 border-hover-orange">
+                            <div class="p-3 bg-primary-dark rounded-circle border border-secondary text-primary-accent fs-2">
+                                <i class="bi bi-youtube"></i>
+                            </div>
+                            <div>
+                                <h5 class="mb-1 text-white">YouTube</h5>
+                                <small class="text-secondary d-block">@printcraft_official</small>
+                                <span class="badge bg-secondary text-primary-accent mt-2">Print Tutorials & Tours</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- TikTok -->
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.1s;">
+                    <a href="https://tiktok.com" target="_blank" class="text-decoration-none">
+                        <div class="glass-card p-4 h-100 d-flex align-items-center gap-3 border-hover-orange">
+                            <div class="p-3 bg-primary-dark rounded-circle border border-secondary text-primary-accent fs-2">
+                                <i class="bi bi-tiktok"></i>
+                            </div>
+                            <div>
+                                <h5 class="mb-1 text-white">TikTok</h5>
+                                <small class="text-secondary d-block">@printcraft</small>
+                                <span class="badge bg-secondary text-primary-accent mt-2">Printing Shorts & Unboxing</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- LinkedIn -->
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.15s;">
+                    <a href="https://linkedin.com" target="_blank" class="text-decoration-none">
+                        <div class="glass-card p-4 h-100 d-flex align-items-center gap-3 border-hover-orange">
+                            <div class="p-3 bg-primary-dark rounded-circle border border-secondary text-primary-accent fs-2">
+                                <i class="bi bi-linkedin"></i>
+                            </div>
+                            <div>
+                                <h5 class="mb-1 text-white">LinkedIn</h5>
+                                <small class="text-secondary d-block">PrintCraft Merchandise Engine</small>
+                                <span class="badge bg-secondary text-primary-accent mt-2">Enterprise B2B Solutions</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- X (Twitter) -->
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.2s;">
+                    <a href="https://twitter.com" target="_blank" class="text-decoration-none">
+                        <div class="glass-card p-4 h-100 d-flex align-items-center gap-3 border-hover-orange">
+                            <div class="p-3 bg-primary-dark rounded-circle border border-secondary text-primary-accent fs-2">
+                                <i class="bi bi-twitter-x"></i>
+                            </div>
+                            <div>
+                                <h5 class="mb-1 text-white">X (Twitter)</h5>
+                                <small class="text-secondary d-block">@printcraft_app</small>
+                                <span class="badge bg-secondary text-primary-accent mt-2">Live Status & Drops</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Discord Creator Hub -->
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.25s;">
+                    <a href="https://discord.com" target="_blank" class="text-decoration-none">
+                        <div class="glass-card p-4 h-100 d-flex align-items-center gap-3 border-hover-orange">
+                            <div class="p-3 bg-primary-dark rounded-circle border border-secondary text-primary-accent fs-2">
+                                <i class="bi bi-discord"></i>
+                            </div>
+                            <div>
+                                <h5 class="mb-1 text-white">Discord</h5>
+                                <small class="text-secondary d-block">PrintCraft Creator Hub</small>
+                                <span class="badge bg-secondary text-primary-accent mt-2">15,000+ Active Creators</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-secondary-dark border-top border-secondary">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand mb-4 d-inline-flex" href="index.html">
+                        <i class="bi bi-printer-fill"></i>
+                        <span>Print<span class="text-primary-accent">Craft</span></span>
+                    </a>
+                    <p class="text-secondary mb-4">PrintCraft is a premium print-on-demand custom merchandise store empowering creators, artists, and e-commerce stores to design and sell custom t-shirts, ceramic mugs, and tote bags.</p>
+                    <!-- Social Media Icons -->
+                    <div class="d-flex align-items-center gap-2 mt-3">
+                        <a href="https://instagram.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="https://youtube.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="https://twitter.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="X (Twitter)"><i class="bi bi-twitter-x"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="Facebook"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-4">Products</h5>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-2"><a href="services.html" class="text-secondary">Custom T-Shirts</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-secondary">Ceramic Mugs</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-4">Creator Hub</h5>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-2"><a href="dashboard.html" class="text-secondary">Seller Dashboard</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h5 class="mb-4">Newsletter</h5>
+                    <form class="d-flex gap-2 mb-3">
+                        <input type="email" class="form-control form-control-glass" placeholder="Enter your email">
+                        <button class="btn btn-primary-orange" type="button">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-top border-secondary mt-5 pt-4 text-center">
+                <p class="text-secondary small mb-0">&copy; 2026 PrintCraft Merchandise Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

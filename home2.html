@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From Screen to Product | PrintCraft Store</title>
+    
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    
+    <!-- Google Fonts: Space Grotesk (Headings) + Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body data-theme="dark">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl navbar-glass">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-printer-fill"></i>
+                <span>Print<span class="text-primary-accent">Craft</span></span>
+            </a>
+            
+            <button class="navbar-toggler border-0 shadow-none text-body ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="bi bi-list fs-2"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="home2.html">Home 2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2 mt-3 mt-xl-0">
+                    <a href="dashboard.html" class="btn btn-secondary-custom d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;" title="Seller Dashboard"><i class="bi bi-speedometer2"></i></a>
+                    <a href="#" id="rtlToggle" class="btn btn-secondary-custom d-flex align-items-center justify-content-center fw-bold" style="width: 40px; height: 40px; font-size: 0.8rem;" title="Toggle RTL">RTL</a>
+                    <a href="#" id="themeToggle" class="btn btn-secondary-custom d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;" title="Toggle Theme"><i class="bi bi-sun"></i></a>
+                    <a href="login.html" class="btn btn-primary-orange fw-semibold ms-2">Seller Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION: DESIGN -> PRODUCT JOURNEY -->
+    <section class="hero-design-journey">
+        <div class="container fade-up">
+            <div class="row align-items-center g-5 mb-5">
+                <div class="col-lg-6 text-start">
+                    <div class="eyebrow-label">CREATIVE JOURNEY</div>
+                    <h1 class="display-3 mb-4">
+                        From Screen to <span class="text-primary-accent">Something Real.</span>
+                    </h1>
+                    <p class="lead mb-4">
+                        Create custom products that turn your ideas into something people can wear, use, and remember.
+                    </p>
+                    <a href="contact.html" class="btn btn-primary-orange btn-lg px-5 py-3 fw-bold">Create Your Product <i class="bi bi-arrow-right ms-2"></i></a>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="glass-card p-3 position-relative">
+                        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded border border-secondary w-100" style="max-height: 360px; object-fit: cover;" alt="Printed Merchandise Showcase">
+                        <div class="position-absolute bottom-0 start-0 m-4 p-3 bg-primary-dark rounded border border-secondary shadow d-flex align-items-center gap-3">
+                            <i class="bi bi-patch-check-fill text-primary-accent fs-3"></i>
+                            <div>
+                                <h6 class="mb-0 text-white">3-Step Automated Transformation</h6>
+                                <small class="text-secondary">Upload design → High-Def Print → Direct Ship</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="journey-stages">
+                <!-- Stage 1 Card: Your Design -->
+                <div class="journey-stage-card">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <span class="badge bg-secondary text-primary-accent border border-secondary px-3 py-2 fw-semibold">STAGE 01</span>
+                        <span class="text-secondary small fw-bold"><i class="bi bi-file-earmark-code text-primary-accent me-1"></i> VECTOR ARTWORK</span>
+                    </div>
+                    <h4 class="mb-2">1. Upload Your Design</h4>
+                    <p class="text-secondary small mb-3">Upload 300 DPI vector artwork, PNG graphics, or custom branding logos.</p>
+                    <div class="position-relative overflow-hidden rounded border border-secondary bg-primary-dark">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80" class="journey-stage-img mt-0" alt="Digital Vector Artwork Upload">
+                    </div>
+                </div>
+
+                <!-- Stage 2 Card: We Print (Highlighted) -->
+                <div class="journey-stage-card active">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <span class="badge bg-primary-accent text-white px-3 py-2 fw-semibold">STAGE 02 • ACTIVE</span>
+                        <span class="text-primary-accent small fw-bold"><i class="bi bi-printer-fill me-1"></i> DTG PRINTING</span>
+                    </div>
+                    <h4 class="mb-2">2. Precision Printing</h4>
+                    <p class="text-secondary small mb-3">Automated DTG printers apply non-fading eco inks onto blank garments.</p>
+                    <div class="position-relative overflow-hidden rounded border border-primary bg-primary-dark">
+                        <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=600&q=80" class="journey-stage-img mt-0" alt="DTG Garment Printing Process">
+                    </div>
+                </div>
+
+                <!-- Stage 3 Card: You Wear It -->
+                <div class="journey-stage-card">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <span class="badge bg-secondary text-primary-accent border border-secondary px-3 py-2 fw-semibold">STAGE 03</span>
+                        <span class="text-secondary small fw-bold"><i class="bi bi-box-seam text-primary-accent me-1"></i> FAST DISPATCH</span>
+                    </div>
+                    <h4 class="mb-2">3. Delivered & Worn</h4>
+                    <p class="text-secondary small mb-3">Retail-packaged custom merchandise shipped directly to your customer.</p>
+                    <div class="position-relative overflow-hidden rounded border border-secondary bg-primary-dark">
+                        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=600&q=80" class="journey-stage-img mt-0" alt="Finished Custom Printed Merchandise">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW UNIQUE SECTION 1 (HOME 2): BENTO GRID — PRODUCT QUALITY STANDARDS -->
+    <section class="py-5 bg-secondary-dark border-top border-secondary">
+        <div class="container py-5">
+            <div class="text-center mb-5 fade-up">
+                <span class="eyebrow-label">BENTO QUALITY SHOWCASE</span>
+                <h2 class="display-6 mt-1">Retail-Grade Manufacturing Craftsmanship</h2>
+            </div>
+
+            <div class="row g-4">
+                <!-- Bento 1: Large Feature -->
+                <div class="col-lg-8 fade-up">
+                    <div class="bento-card d-flex flex-column justify-content-between p-4">
+                        <div>
+                            <span class="badge bg-primary-accent text-white mb-3">HEAVYWEIGHT COTTON</span>
+                            <h3>240 GSM Combed Ring-Spun Cotton Blanks</h3>
+                            <p class="text-secondary mb-4">Engineered specifically for direct-to-garment printing to prevent color bleeding, shrink, or loss of detail after repeated machine washes.</p>
+                        </div>
+                        <div class="p-3 bg-primary-dark rounded border border-secondary d-flex justify-content-between align-items-center">
+                            <span class="text-secondary small"><i class="bi bi-shield-check text-primary-accent me-1"></i> Pre-shrunk 100% Cotton</span>
+                            <span class="fw-bold text-primary-accent">DTG Ready</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bento 2: Water-Based Inks -->
+                <div class="col-lg-4 fade-up" style="transition-delay: 0.1s;">
+                    <div class="bento-card p-4">
+                        <div class="text-primary-accent fs-1 mb-3"><i class="bi bi-droplet-fill"></i></div>
+                        <h4>100% Water-Based Inks</h4>
+                        <p class="text-secondary small mb-0">Oeko-Tex certified non-toxic inks producing rich vector contrast without stiff plastic feel.</p>
+                    </div>
+                </div>
+
+                <!-- Bento 3: Ceramic Sublimation -->
+                <div class="col-lg-4 fade-up">
+                    <div class="bento-card p-4">
+                        <div class="text-primary-accent fs-1 mb-3"><i class="bi bi-cup-hot-fill"></i></div>
+                        <h4>Dishwasher-Safe Ceramic</h4>
+                        <p class="text-secondary small mb-0">Sublimation heating bonds pigments into ceramic glaze for 100% scratch-proof mugs.</p>
+                    </div>
+                </div>
+
+                <!-- Bento 4: Reinforced Stitching -->
+                <div class="col-lg-8 fade-up" style="transition-delay: 0.1s;">
+                    <div class="bento-card p-4 d-flex align-items-center gap-4">
+                        <div class="badge bg-primary-dark p-3 rounded text-primary-accent border border-secondary fs-2"><i class="bi bi-scissors"></i></div>
+                        <div>
+                            <h4>Double-Stitched Reinforced Hems</h4>
+                            <p class="text-secondary small mb-0">Shoulder-to-shoulder taping and twin-needle stitching ensure maximum garment durability under daily wear.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW UNIQUE SECTION 2 (HOME 2): REAL-TIME STOREFRONT INTEGRATION ECOSYSTEM -->
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5 fade-up">
+                    <span class="eyebrow-label">STORE INTEGRATIONS</span>
+                    <h2 class="display-6 mt-1 mb-3">Sync Your Existing E-Commerce Storefront in 1-Click</h2>
+                    <p class="text-secondary mb-4">Connect PrintCraft to Shopify, Etsy, WooCommerce, or Squarespace. Orders route automatically to print lines without manual data entry.</p>
+                    <a href="register.html" class="btn btn-primary-orange py-3 px-4 fw-bold">Connect Your Store</a>
+                </div>
+
+                <div class="col-lg-7 fade-up" style="transition-delay: 0.1s;">
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <div class="glass-card p-4 d-flex align-items-center gap-3">
+                                <i class="bi bi-bag-check-fill text-primary-accent fs-2"></i>
+                                <div>
+                                    <h5 class="mb-0">Shopify App</h5>
+                                    <small class="text-success"><i class="bi bi-check-circle-fill me-1"></i> Auto Order Sync</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="glass-card p-4 d-flex align-items-center gap-3">
+                                <i class="bi bi-shop text-primary-accent fs-2"></i>
+                                <div>
+                                    <h5 class="mb-0">Etsy Integration</h5>
+                                    <small class="text-success"><i class="bi bi-check-circle-fill me-1"></i> White-Label Tracking</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="glass-card p-4 d-flex align-items-center gap-3">
+                                <i class="bi bi-cart3 text-primary-accent fs-2"></i>
+                                <div>
+                                    <h5 class="mb-0">WooCommerce</h5>
+                                    <small class="text-success"><i class="bi bi-check-circle-fill me-1"></i> REST API Plugin</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="glass-card p-4 d-flex align-items-center gap-3">
+                                <i class="bi bi-globe2 text-primary-accent fs-2"></i>
+                                <div>
+                                    <h5 class="mb-0">Squarespace & Wix</h5>
+                                    <small class="text-success"><i class="bi bi-check-circle-fill me-1"></i> Instant Product Push</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW UNIQUE SECTION 3 (HOME 2): TRENDING CREATOR COLLECTION SHOWCASE -->
+    <section class="py-5 bg-secondary-dark border-top border-secondary">
+        <div class="container py-5">
+            <div class="d-flex justify-content-between align-items-end mb-5 fade-up">
+                <div>
+                    <span class="eyebrow-label">CREATOR SPOTLIGHT</span>
+                    <h2 class="display-6 mt-1 mb-0">Trending Creator Merch drops</h2>
+                </div>
+                <a href="services.html" class="btn btn-secondary-custom">View All Drops <i class="bi bi-arrow-right"></i></a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <div class="product-card">
+                        <div class="product-img-wrapper">
+                            <span class="badge-category">Streetwear Drop</span>
+                            <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=600&q=80" alt="Cyberpunk Hoodie Drop">
+                        </div>
+                        <h4 class="product-title">Neon Cyberpunk Oversized Tee</h4>
+                        <p class="product-desc">Heavyweight 240 GSM cotton with reflective chest logo print.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$28.00</span>
+                            <a href="contact.html" class="btn btn-primary-orange btn-sm">Order Sample</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.1s;">
+                    <div class="product-card">
+                        <div class="product-img-wrapper">
+                            <span class="badge-category">Drinkware Drop</span>
+                            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80" alt="Minimalist Dev Mug">
+                        </div>
+                        <h4 class="product-title">Developer Fuel 15oz Mug</h4>
+                        <p class="product-desc">Full wrap sublimation ceramic mug with matte black finish.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$18.00</span>
+                            <a href="contact.html" class="btn btn-primary-orange btn-sm">Order Sample</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.2s;">
+                    <div class="product-card">
+                        <div class="product-img-wrapper">
+                            <span class="badge-category">Eco Merch</span>
+                            <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80" alt="Botanical Tote Bag">
+                        </div>
+                        <h4 class="product-title">Botanical Studio Canvas Tote</h4>
+                        <p class="product-desc">100% Organic 12oz canvas tote bag with reinforced handles.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$22.00</span>
+                            <a href="contact.html" class="btn btn-primary-orange btn-sm">Order Sample</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-secondary-dark border-top border-secondary">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand mb-4 d-inline-flex" href="index.html">
+                        <i class="bi bi-printer-fill"></i>
+                        <span>Print<span class="text-primary-accent">Craft</span></span>
+                    </a>
+                    <p class="text-secondary mb-4">PrintCraft is a premium print-on-demand custom merchandise store empowering creators, artists, and e-commerce stores to design and sell custom t-shirts, ceramic mugs, and tote bags.</p>
+                    <!-- Social Media Icons -->
+                    <div class="d-flex align-items-center gap-2 mt-3">
+                        <a href="https://instagram.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="https://youtube.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="https://twitter.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="X (Twitter)"><i class="bi bi-twitter-x"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="Facebook"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-4">Products</h5>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-2"><a href="services.html" class="text-secondary">Custom T-Shirts</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-secondary">Ceramic Mugs</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-4">Creator Hub</h5>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-2"><a href="dashboard.html" class="text-secondary">Seller Dashboard</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h5 class="mb-4">Newsletter</h5>
+                    <form class="d-flex gap-2 mb-3">
+                        <input type="email" class="form-control form-control-glass" placeholder="Enter your email">
+                        <button class="btn btn-primary-orange" type="button">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-top border-secondary mt-5 pt-4 text-center">
+                <p class="text-secondary small mb-0">&copy; 2026 PrintCraft Merchandise Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us — Behind The Print | PrintCraft Store</title>
+    
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    
+    <!-- Google Fonts: Space Grotesk (Headings) + Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body data-theme="dark">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl navbar-glass">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-printer-fill"></i>
+                <span>Print<span class="text-primary-accent">Craft</span></span>
+            </a>
+            
+            <button class="navbar-toggler border-0 shadow-none text-body ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="bi bi-list fs-2"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2 mt-3 mt-xl-0">
+                    <a href="dashboard.html" class="btn btn-secondary-custom d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;" title="Seller Dashboard"><i class="bi bi-speedometer2"></i></a>
+                    <a href="#" id="rtlToggle" class="btn btn-secondary-custom d-flex align-items-center justify-content-center fw-bold" style="width: 40px; height: 40px; font-size: 0.8rem;" title="Toggle RTL">RTL</a>
+                    <a href="#" id="themeToggle" class="btn btn-secondary-custom d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;" title="Toggle Theme"><i class="bi bi-sun"></i></a>
+                    <a href="login.html" class="btn btn-primary-orange fw-semibold ms-2">Seller Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION: BEHIND THE PRINT -->
+    <section class="hero-editorial-about">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 fade-up">
+                    <div class="eyebrow-label">ABOUT PRINTCRAFT</div>
+                    <h1 class="display-3 mb-4">
+                        We Turn Blank Products Into <span class="text-primary-accent">Your Next Big Idea.</span>
+                    </h1>
+                    <p class="lead mb-4">
+                        PrintCraft helps creators, brands, and businesses turn original ideas into premium custom merchandise — without the burden of holding inventory.
+                    </p>
+                    <div class="d-flex gap-3 mb-4">
+                        <a href="#history" class="btn btn-primary-orange btn-lg px-4 py-3 fw-bold">Explore Our Journey <i class="bi bi-arrow-down ms-1"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 fade-up" style="transition-delay: 0.1s;">
+                    <div class="glass-card p-3">
+                        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded w-100" alt="PrintCraft Studio Workshop">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW UNIQUE SECTION 1 (ABOUT): INTERACTIVE BRAND HISTORY TIMELINE -->
+    <section class="py-5 bg-secondary-dark border-top border-secondary" id="history">
+        <div class="container py-5">
+            <div class="text-center mb-5 fade-up">
+                <span class="eyebrow-label">OUR MILESTONES</span>
+                <h2 class="display-6 mt-1">The Evolution of PrintCraft (2021 – 2026)</h2>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8 fade-up">
+                    <div class="timeline-track">
+                        <!-- Milestone 1 -->
+                        <div class="timeline-item">
+                            <span class="badge bg-primary-accent text-white mb-2">2021 • LAUNCH</span>
+                            <h4>Founded in Los Angeles Creative Studio</h4>
+                            <p class="text-secondary small mb-0">PrintCraft started with a single DTG printing machine and a goal to provide local streetwear creators with retail-grade apparel blanks.</p>
+                        </div>
+
+                        <!-- Milestone 2 -->
+                        <div class="timeline-item">
+                            <span class="badge bg-primary-accent text-white mb-2">2023 • EXPANSION</span>
+                            <h4>100,000 Custom Products Delivered</h4>
+                            <p class="text-secondary small mb-0">Expanded catalog into dye-sublimation ceramic mugs and canvas tote bags while launching automated Shopify API integration.</p>
+                        </div>
+
+                        <!-- Milestone 3 -->
+                        <div class="timeline-item">
+                            <span class="badge bg-primary-accent text-white mb-2">2025 • SUSTAINABILITY</span>
+                            <h4>100% Non-Toxic Water-Based Ink Standard</h4>
+                            <p class="text-secondary small mb-0">Completely eliminated plastisol inks in favor of Oeko-Tex certified eco-friendly water-based pigments and organic cotton blanks.</p>
+                        </div>
+
+                        <!-- Milestone 4 -->
+                        <div class="timeline-item">
+                            <span class="badge bg-primary-accent text-white mb-2">2026 • GLOBAL HUBS</span>
+                            <h4>Automated Global Fulfillment Network</h4>
+                            <p class="text-secondary small mb-0">Operating 24/7 printing facilities in US, Europe, and Asia-Pacific to fulfill orders within 24-48 hours globally.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW UNIQUE SECTION 2 (ABOUT): SUSTAINABLE ECO-PRINTING CRAFTSMANSHIP -->
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5 fade-up">
+                    <span class="eyebrow-label">ECO-PRINTING STANDARDS</span>
+                    <h2 class="display-6 mt-1 mb-3">Sustainable Printing for a Cleaner Planet</h2>
+                    <p class="text-secondary mb-4">Print-on-demand inherently eliminates unsold inventory overproduction. We take it further by utilizing 100% sustainable materials at every step.</p>
+                    <a href="services.html" class="btn btn-secondary-custom">View Product Blanks</a>
+                </div>
+
+                <div class="col-lg-7 fade-up" style="transition-delay: 0.1s;">
+                    <div class="row g-4">
+                        <div class="col-sm-6">
+                            <div class="glass-card p-4 h-100">
+                                <div class="text-primary-accent fs-2 mb-2"><i class="bi bi-droplet-half"></i></div>
+                                <h5>Zero Water Waste</h5>
+                                <p class="text-secondary small mb-0">Our closed-loop DTG technology reduces water usage by 95% compared to traditional screen printing.</p>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="glass-card p-4 h-100">
+                                <div class="text-primary-accent fs-2 mb-2"><i class="bi bi-box-seam"></i></div>
+                                <h5>Zero Plastic Mailers</h5>
+                                <p class="text-secondary small mb-0">Orders ship in 100% recycled paper mailer bags that degrade naturally without leaving microplastics.</p>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="glass-card p-4 h-100">
+                                <div class="text-primary-accent fs-2 mb-2"><i class="bi bi-flower1"></i></div>
+                                <h5>Organic Cotton Blanks</h5>
+                                <p class="text-secondary small mb-0">Ethically harvested combed cotton grown without chemical pesticides or synthetic fertilizers.</p>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="glass-card p-4 h-100">
+                                <div class="text-primary-accent fs-2 mb-2"><i class="bi bi-truck-flatbed"></i></div>
+                                <h5>Carbon-Neutral Shipping</h5>
+                                <p class="text-secondary small mb-0">We offset carbon emissions on every order by routing packages through localized print hubs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW UNIQUE SECTION 3 (ABOUT): LEADERSHIP & MASTER PRINTERS STUDIO TEAM -->
+    <section class="py-5 bg-secondary-dark border-top border-secondary">
+        <div class="container py-5">
+            <div class="text-center mb-5 fade-up">
+                <span class="eyebrow-label">MASTER PRINTERS</span>
+                <h2 class="display-6 mt-1">Meet the Team Behind Your Merchandise</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <div class="glass-card p-4 text-center">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" class="rounded-circle mb-3 border border-primary p-1" style="width: 110px; height: 110px; object-fit: cover;" alt="Marcus Vance">
+                        <h4 class="mb-1">Marcus Vance</h4>
+                        <small class="text-primary-accent fw-bold d-block mb-3">Head of Print Operations</small>
+                        <p class="text-secondary small mb-0">15+ years in textile screen printing and vector color calibration. Oversees precision on all garment orders.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.1s;">
+                    <div class="glass-card p-4 text-center">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" class="rounded-circle mb-3 border border-primary p-1" style="width: 110px; height: 110px; object-fit: cover;" alt="Elena Rostova">
+                        <h4 class="mb-1">Elena Rostova</h4>
+                        <small class="text-primary-accent fw-bold d-block mb-3">Director of Sustainable Tech</small>
+                        <p class="text-secondary small mb-0">Pioneered our Oeko-Tex non-toxic water ink standards and zero-plastic recyclable packaging workflow.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.2s;">
+                    <div class="glass-card p-4 text-center">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80" class="rounded-circle mb-3 border border-primary p-1" style="width: 110px; height: 110px; object-fit: cover;" alt="David Chen">
+                        <h4 class="mb-1">David Chen</h4>
+                        <small class="text-primary-accent fw-bold d-block mb-3">Lead Color Specialist</small>
+                        <p class="text-secondary small mb-0">Ensures 100% Pantone color matching between digital screen art and physical printed merchandise.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW UNIQUE SECTION 4 (ABOUT): PRINTCRAFT QUALITY GUARANTEE & PROMISES -->
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5 fade-up">
+                <span class="eyebrow-label">OUR CORE PROMISES</span>
+                <h2 class="display-6 mt-1">4 Quality Guarantees Behind Every Printed Order</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6 fade-up">
+                    <div class="glass-card p-4 h-100 border-start border-primary" style="border-start-width: 4px !important;">
+                        <div class="text-primary-accent fs-2 mb-3"><i class="bi bi-shield-check"></i></div>
+                        <h4>Pantone® Accuracy</h4>
+                        <p class="text-secondary small mb-0">Spectral color scanning ensures 100% fidelity between digital art and physical garments.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 fade-up" style="transition-delay: 0.1s;">
+                    <div class="glass-card p-4 h-100 border-start border-primary" style="border-start-width: 4px !important;">
+                        <div class="text-primary-accent fs-2 mb-3"><i class="bi bi-water"></i></div>
+                        <h4>50-Wash Tested</h4>
+                        <p class="text-secondary small mb-0">Garment samples undergo 50 high-temperature wash cycles before blank approval.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 fade-up" style="transition-delay: 0.2s;">
+                    <div class="glass-card p-4 h-100 border-start border-primary" style="border-start-width: 4px !important;">
+                        <div class="text-primary-accent fs-2 mb-3"><i class="bi bi-lightning-charge-fill"></i></div>
+                        <h4>24-48h Production</h4>
+                        <p class="text-secondary small mb-0">Automated print queue routing delivers 95% order dispatch within 24 to 48 hours.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 fade-up" style="transition-delay: 0.3s;">
+                    <div class="glass-card p-4 h-100 border-start border-primary" style="border-start-width: 4px !important;">
+                        <div class="text-primary-accent fs-2 mb-3"><i class="bi bi-box-seam"></i></div>
+                        <h4>100% White Label</h4>
+                        <p class="text-secondary small mb-0">Zero PrintCraft branding on mailer packages — your store identity is 100% preserved.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Banner CTA Box -->
+            <div class="glass-card p-4 p-md-5 mt-5 text-center fade-up">
+                <h3 class="mb-3">Ready to Experience Retail-Grade Merchandise Printing?</h3>
+                <p class="text-secondary mx-auto mb-4" style="max-width: 650px;">Join thousands of creators and e-commerce stores producing custom merchandise with zero inventory risk.</p>
+                <div class="d-flex justify-content-center gap-3 flex-wrap">
+                    <a href="register.html" class="btn btn-primary-orange btn-lg px-4 py-3 fw-bold">Open Creator Store</a>
+                    <a href="contact.html" class="btn btn-secondary-custom btn-lg px-4 py-3 fw-bold">Order Sample Pack</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-secondary-dark border-top border-secondary">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand mb-4 d-inline-flex" href="index.html">
+                        <i class="bi bi-printer-fill"></i>
+                        <span>Print<span class="text-primary-accent">Craft</span></span>
+                    </a>
+                    <p class="text-secondary mb-4">PrintCraft is a premium print-on-demand custom merchandise store empowering creators, artists, and e-commerce stores to design and sell custom t-shirts, ceramic mugs, and tote bags.</p>
+                    <!-- Social Media Icons -->
+                    <div class="d-flex align-items-center gap-2 mt-3">
+                        <a href="https://instagram.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="https://youtube.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="https://twitter.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="X (Twitter)"><i class="bi bi-twitter-x"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="Facebook"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-4">Products</h5>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-2"><a href="services.html" class="text-secondary">Custom T-Shirts</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-secondary">Ceramic Mugs</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-4">Creator Hub</h5>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-2"><a href="dashboard.html" class="text-secondary">Seller Dashboard</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h5 class="mb-4">Newsletter</h5>
+                    <form class="d-flex gap-2 mb-3">
+                        <input type="email" class="form-control form-control-glass" placeholder="Enter your email">
+                        <button class="btn btn-primary-orange" type="button">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-top border-secondary mt-5 pt-4 text-center">
+                <p class="text-secondary small mb-0">&copy; 2026 PrintCraft Merchandise Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

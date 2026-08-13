@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seller Dashboard | PrintCraft Custom Merchandise</title>
+    
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    
+    <!-- Google Fonts: Space Grotesk (Headings) + Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body data-theme="dark" class="bg-primary-dark">
+
+    <div class="d-flex">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar-glass p-3 d-flex flex-column justify-content-between" id="sidebar" style="width: 280px; height: 100vh; position: sticky; top: 0; border-right: 1px solid var(--border-color); background: var(--secondary-bg);">
+            <div>
+                <!-- Brand -->
+                <a class="navbar-brand d-flex align-items-center gap-2 mb-4 px-2" href="index.html">
+                    <i class="bi bi-printer-fill text-primary-accent fs-3"></i>
+                    <span class="fs-4 fw-bold">Print<span class="text-primary-accent">Craft</span></span>
+                </a>
+                
+                <!-- Nav Links -->
+                <ul class="nav nav-pills flex-column gap-2" id="dashboardTabs" role="tablist">
+                    <li class="nav-item">
+                        <button class="nav-link active w-100 text-start d-flex align-items-center gap-3" id="tab-overview" data-bs-toggle="pill" data-bs-target="#overview" type="button">
+                            <i class="bi bi-grid-1x2-fill"></i> Store Overview
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-link w-100 text-start d-flex align-items-center gap-3" id="tab-upload" data-bs-toggle="pill" data-bs-target="#upload-artwork" type="button">
+                            <i class="bi bi-cloud-arrow-up-fill"></i> Upload Artwork
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-link w-100 text-start d-flex align-items-center gap-3" id="tab-listings" data-bs-toggle="pill" data-bs-target="#product-listings" type="button">
+                            <i class="bi bi-bag-check-fill"></i> Product Listings
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-link w-100 text-start d-flex align-items-center gap-3" id="tab-orders" data-bs-toggle="pill" data-bs-target="#order-tracking" type="button">
+                            <i class="bi bi-box-seam-fill"></i> Track Orders
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-link w-100 text-start d-flex align-items-center gap-3" id="tab-payouts" data-bs-toggle="pill" data-bs-target="#payout-summaries" type="button">
+                            <i class="bi bi-wallet-fill"></i> Payout Summaries
+                        </button>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Bottom Controls -->
+            <div class="border-top border-secondary pt-3">
+                <div class="d-flex align-items-center justify-content-between mb-3 px-2">
+                    <div class="d-flex align-items-center gap-2">
+                        <img src="https://ui-avatars.com/api/?name=Creator+Store&background=FF5A36&color=fff" class="rounded-circle" width="36" alt="Store Avatar">
+                        <div class="lh-1">
+                            <small class="d-block text-white fw-bold">UrbanThread Store</small>
+                            <small class="text-secondary" style="font-size: 0.75rem;">Pro Merchant</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex gap-2">
+                    <button id="rtlToggle" class="btn btn-secondary-custom btn-sm flex-grow-1">RTL</button>
+                    <button id="themeToggle" class="btn btn-secondary-custom btn-sm flex-grow-1"><i class="bi bi-sun"></i></button>
+                    <a href="index.html" class="btn btn-outline-danger btn-sm" title="Exit to Storefront"><i class="bi bi-box-arrow-right"></i></a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-grow-1 p-4 overflow-auto" style="height: 100vh;">
+            
+            <!-- Top Bar -->
+            <header class="d-flex justify-content-between align-items-center mb-4 pb-3 border-bottom border-secondary">
+                <div class="d-flex align-items-center gap-3">
+                    <button class="btn btn-secondary-custom d-xl-none" id="sidebarToggle"><i class="bi bi-list fs-4"></i></button>
+                    <h3 class="fw-bold mb-0">Seller Dashboard</h3>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="contact.html" class="btn btn-secondary-custom btn-sm"><i class="bi bi-cart-plus me-1"></i> Order Samples</a>
+                    <button class="btn btn-primary-orange btn-sm" onclick="document.getElementById('tab-upload').click()"><i class="bi bi-plus-lg me-1"></i> Create Listing</button>
+                </div>
+            </header>
+
+            <!-- Tab Content -->
+            <div class="tab-content" id="dashboardTabContent">
+                
+                <!-- 1. Store Overview Panel -->
+                <div class="tab-pane fade show active" id="overview" role="tabpanel">
+                    <!-- Stat Cards Row -->
+                    <div class="row g-3 mb-4">
+                        <div class="col-xl-3 col-sm-6">
+                            <div class="glass-card p-3 d-flex align-items-center gap-3">
+                                <div class="badge bg-primary-dark p-3 rounded text-primary-accent border border-secondary fs-3"><i class="bi bi-currency-dollar"></i></div>
+                                <div>
+                                    <small class="text-secondary d-block">Gross Store Sales</small>
+                                    <h4 class="fw-bold mb-0">$42,800</h4>
+                                    <small class="text-success" style="font-size: 0.75rem;"><i class="bi bi-arrow-up-right me-1"></i>+21.4% this month</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-sm-6">
+                            <div class="glass-card p-3 d-flex align-items-center gap-3">
+                                <div class="badge bg-primary-dark p-3 rounded text-warning border border-secondary fs-3"><i class="bi bi-box-seam"></i></div>
+                                <div>
+                                    <small class="text-secondary d-block">Orders Processed</small>
+                                    <h4 class="fw-bold mb-0">1,620</h4>
+                                    <small class="text-success" style="font-size: 0.75rem;"><i class="bi bi-check2-circle me-1"></i>99.4% fulfilled</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-sm-6">
+                            <div class="glass-card p-3 d-flex align-items-center gap-3">
+                                <div class="badge bg-primary-dark p-3 rounded text-success border border-secondary fs-3"><i class="bi bi-bag-heart"></i></div>
+                                <div>
+                                    <small class="text-secondary d-block">Active Product Listings</small>
+                                    <h4 class="fw-bold mb-0">52 Items</h4>
+                                    <small class="text-secondary" style="font-size: 0.75rem;">T-Shirts, Mugs & Bags</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-sm-6">
+                            <div class="glass-card p-3 d-flex align-items-center gap-3">
+                                <div class="badge bg-primary-dark p-3 rounded text-danger border border-secondary fs-3"><i class="bi bi-wallet2"></i></div>
+                                <div>
+                                    <small class="text-secondary d-block">Available Payout</small>
+                                    <h4 class="fw-bold mb-0">$5,840</h4>
+                                    <small class="text-primary-accent" style="font-size: 0.75rem;">Ready for transfer</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Charts Row -->
+                    <div class="row g-4 mb-4">
+                        <div class="col-lg-5">
+                            <div class="glass-card p-4 h-100">
+                                <h5 class="fw-bold mb-3">Sales Distribution by Category</h5>
+                                <div style="height: 260px; position: relative;">
+                                    <canvas id="vulnChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-7">
+                            <div class="glass-card p-4 h-100">
+                                <h5 class="fw-bold mb-3">Monthly Revenue & Creator Payouts</h5>
+                                <div style="height: 260px; position: relative;">
+                                    <canvas id="gasChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Upload Artwork Panel -->
+                <div class="tab-pane fade" id="upload-artwork" role="tabpanel">
+                    <div class="glass-card p-4 mx-auto" style="max-width: 800px;">
+                        <h4 class="fw-bold mb-2"><i class="bi bi-cloud-arrow-up text-primary-accent me-2"></i>Upload Artwork & Create Mockup</h4>
+                        <p class="text-secondary small mb-4">Upload vector graphics (.SVG) or high-resolution transparent PNG files (300 DPI minimum recommended).</p>
+                        
+                        <form onsubmit="event.preventDefault(); alert('Artwork uploaded successfully! Product listing created.');">
+                            <div class="border border-2 border-dashed border-secondary rounded p-5 text-center mb-4 bg-primary-dark hover-effect" style="cursor: pointer;">
+                                <i class="bi bi-image-fill display-3 text-primary-accent mb-3 d-block"></i>
+                                <h5 class="fw-bold">Drag & Drop Artwork File Here</h5>
+                                <p class="text-secondary small mb-2">Supported formats: PNG, SVG, AI (Max 50MB)</p>
+                                <span class="btn btn-secondary-custom btn-sm mt-2">Browse Files</span>
+                            </div>
+
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label text-secondary small">Product Category</label>
+                                    <select class="form-select form-control-glass">
+                                        <option>Classic Cotton T-Shirt ($8.50 Base)</option>
+                                        <option>Ceramic Mug 11oz/15oz ($4.20 Base)</option>
+                                        <option>Heavyweight Canvas Tote Bag ($6.80 Base)</option>
+                                        <option>Unisex Pullover Hoodie ($18.00 Base)</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label text-secondary small">Your Retail Price ($)</label>
+                                    <input type="number" class="form-control form-control-glass" value="25.00" step="0.50">
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-primary-orange w-100 py-3 fw-bold"><i class="bi bi-printer me-2"></i>Publish Merchandise Listing</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- 3. Product Listings Panel -->
+                <div class="tab-pane fade" id="product-listings" role="tabpanel">
+                    <div class="glass-card p-4">
+                        <h4 class="fw-bold mb-3"><i class="bi bi-bag-check text-primary-accent me-2"></i>Active Product Catalog</h4>
+                        <div class="table-responsive">
+                            <table class="table table-dark table-hover bg-transparent align-middle mb-0">
+                                <thead>
+                                    <tr class="text-secondary border-secondary">
+                                        <th>Product Title</th>
+                                        <th>Category</th>
+                                        <th>Base Price</th>
+                                        <th>Retail Price</th>
+                                        <th>Profit Margin</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-secondary">
+                                        <td>Retro Neon Graphic T-Shirt</td>
+                                        <td><span class="badge bg-primary">T-Shirt</span></td>
+                                        <td>$8.50</td>
+                                        <td class="fw-bold">$26.00</td>
+                                        <td class="text-primary-accent fw-bold">+$17.50</td>
+                                        <td><span class="badge bg-success">Active</span></td>
+                                    </tr>
+                                    <tr class="border-secondary">
+                                        <td>Morning Coffee Code Mug</td>
+                                        <td><span class="badge bg-warning text-dark">Ceramic Mug</span></td>
+                                        <td>$4.20</td>
+                                        <td class="fw-bold">$18.00</td>
+                                        <td class="text-primary-accent fw-bold">+$13.80</td>
+                                        <td><span class="badge bg-success">Active</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Track Orders Panel -->
+                <div class="tab-pane fade" id="order-tracking" role="tabpanel">
+                    <div class="glass-card p-4">
+                        <h4 class="fw-bold mb-3"><i class="bi bi-box-seam text-primary-accent me-2"></i>Customer Orders</h4>
+                        <div class="table-responsive">
+                            <table class="table table-dark table-hover bg-transparent align-middle mb-0">
+                                <thead>
+                                    <tr class="text-secondary border-secondary">
+                                        <th>Order ID</th>
+                                        <th>Customer</th>
+                                        <th>Item</th>
+                                        <th>Status</th>
+                                        <th>Tracking</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-secondary">
+                                        <td class="font-monospace text-primary-accent">#POD-8942</td>
+                                        <td>John Smith</td>
+                                        <td>Custom T-Shirt (L)</td>
+                                        <td><span class="badge bg-warning text-dark">Printing</span></td>
+                                        <td class="font-monospace text-secondary">TRK-98214</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Payout Summaries Panel -->
+                <div class="tab-pane fade" id="payout-summaries" role="tabpanel">
+                    <div class="glass-card p-4">
+                        <h4 class="fw-bold mb-3"><i class="bi bi-wallet2 text-primary-accent me-2"></i>Payout Summaries</h4>
+                        <h2 class="display-5 text-primary-accent mb-3">$5,840.00</h2>
+                        <button class="btn btn-primary-orange py-3 px-5 fw-bold" onclick="alert('Payout transfer of $5,840.00 requested!')">Request Instant Payout</button>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

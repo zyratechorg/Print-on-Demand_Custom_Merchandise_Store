@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrintCraft | Premium Custom Merchandise & Print-on-Demand Store</title>
+    
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="description" content="Turn your ideas into custom apparel and merchandise. Design it, personalize it, and let us bring it to life with zero inventory risk.">
+    
+    <!-- Google Fonts: Space Grotesk (Headings) + Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body data-theme="dark">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl navbar-glass">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-printer-fill"></i>
+                <span>Print<span class="text-primary-accent">Craft</span></span>
+            </a>
+            
+            <button class="navbar-toggler border-0 shadow-none text-body ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="bi bi-list fs-2"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2 mt-3 mt-xl-0">
+                    <a href="dashboard.html" class="btn btn-secondary-custom d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;" title="Seller Dashboard"><i class="bi bi-speedometer2"></i></a>
+                    <a href="#" id="rtlToggle" class="btn btn-secondary-custom d-flex align-items-center justify-content-center fw-bold" style="width: 40px; height: 40px; font-size: 0.8rem;" title="Toggle RTL">RTL</a>
+                    <a href="#" id="themeToggle" class="btn btn-secondary-custom d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;" title="Toggle Theme"><i class="bi bi-sun"></i></a>
+                    <a href="login.html" class="btn btn-primary-orange fw-semibold ms-2">Seller Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION: THE CREATIVE WORKSHOP -->
+    <section class="hero-creative-workshop">
+        <div class="container position-relative z-index-2">
+            <div class="row align-items-center g-5">
+                <!-- Left Content Column -->
+                <div class="col-lg-6 fade-up">
+                    <div class="eyebrow-label">PRINT-ON-DEMAND MERCHANDISE STORE</div>
+                    <h1 class="display-3 mb-4">
+                        Your Ideas.<br><span class="text-primary-accent">Printed Your Way.</span>
+                    </h1>
+                    <p class="lead mb-4">Turn your creativity into premium custom merchandise. Design custom t-shirts, ceramic mugs, and tote bags with zero inventory risk and 24-48h global dispatch.</p>
+                    
+                    <div class="d-flex flex-wrap gap-3 mb-5">
+                        <a href="#workbench" class="btn btn-primary-orange btn-lg px-4 py-3 fw-bold">Start Customizing <i class="bi bi-arrow-right ms-1"></i></a>
+                        <a href="services.html" class="btn btn-secondary-custom btn-lg px-4 py-3 fw-bold">Explore Catalog</a>
+                    </div>
+
+                    <!-- Key Stats Bar -->
+                    <div class="row g-3 pt-3 border-top border-secondary">
+                        <div class="col-4">
+                            <h3 class="mb-0 text-primary-accent fw-bold"><span class="counter-value" data-target="250">0</span>K+</h3>
+                            <small class="text-secondary">Products Printed</small>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="mb-0 text-primary-accent fw-bold">$<span class="counter-value" data-target="12">0</span>M+</h3>
+                            <small class="text-secondary">Creator Earnings</small>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="mb-0 text-primary-accent fw-bold"><span class="counter-value" data-target="99">0</span>%</h3>
+                            <small class="text-secondary">Satisfaction Rate</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: 4-Card Product Display Bento Collage -->
+                <div class="col-lg-6 fade-up" style="transition-delay: 0.1s;">
+                    <div class="hero-product-grid">
+                        <!-- Card 1: Custom Heavyweight T-Shirt -->
+                        <div class="hero-product-card">
+                            <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=500&q=80" alt="Custom Graphic T-Shirt">
+                            <div class="card-overlay-badge">
+                                <i class="bi bi-tag-fill text-primary-accent"></i>
+                                <span>T-Shirts • From $8.50</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: Ceramic Mug -->
+                        <div class="hero-product-card">
+                            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=500&q=80" alt="Custom Ceramic Mug">
+                            <div class="card-overlay-badge">
+                                <i class="bi bi-cup-hot-fill text-primary-accent"></i>
+                                <span>Mugs • From $4.20</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 3: Canvas Tote Bag -->
+                        <div class="hero-product-card">
+                            <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=500&q=80" alt="Canvas Tote Bag">
+                            <div class="card-overlay-badge">
+                                <i class="bi bi-bag-heart-fill text-primary-accent"></i>
+                                <span>Totes • From $6.80</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 4: Pullover Hoodie -->
+                        <div class="hero-product-card">
+                            <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=500&q=80" alt="Custom Pullover Hoodie">
+                            <div class="card-overlay-badge">
+                                <i class="bi bi-shop text-primary-accent"></i>
+                                <span>Hoodies • From $18.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW UNIQUE SECTION 1 (HOME): INTERACTIVE PRODUCT CUSTOMIZATION WORKBENCH -->
+    <section class="py-5 bg-secondary-dark border-top border-secondary" id="workbench">
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5 fade-up">
+                    <span class="eyebrow-label">INTERACTIVE WORKBENCH</span>
+                    <h2 class="display-6 mt-1 mb-3">Live Customization & Color Studio</h2>
+                    <p class="text-secondary mb-4">Test fabric swatches, placement angles, and direct-to-garment print density in real-time before sending to production.</p>
+                    
+                    <!-- Color Swatches Selector -->
+                    <div class="mb-4">
+                        <label class="form-label text-secondary small fw-bold d-block">SELECT FABRIC BLANK COLOR</label>
+                        <div class="d-flex gap-3 align-items-center">
+                            <div class="color-swatch active" style="background: #111111;" title="Deep Black"></div>
+                            <div class="color-swatch" style="background: #F7F7F5;" title="Warm Off-White"></div>
+                            <div class="color-swatch" style="background: #FF5A36;" title="Vibrant Orange"></div>
+                            <div class="color-swatch" style="background: #4A4A4A;" title="Charcoal Heather"></div>
+                        </div>
+                    </div>
+
+                    <!-- Placement Options -->
+                    <div class="mb-4">
+                        <label class="form-label text-secondary small fw-bold d-block">PRINT PLACEMENT POSITION</label>
+                        <div class="d-flex gap-2 flex-wrap">
+                            <button class="btn btn-secondary-custom btn-sm active"><i class="bi bi-box-arrow-in-up-left me-1"></i> Left Chest Logo</button>
+                            <button class="btn btn-secondary-custom btn-sm"><i class="bi bi-square me-1"></i> Oversized Back Print</button>
+                            <button class="btn btn-secondary-custom btn-sm"><i class="bi bi-tag me-1"></i> Sleeve Tag</button>
+                        </div>
+                    </div>
+
+                    <a href="contact.html" class="btn btn-primary-orange py-3 px-4 fw-bold">Order Custom Sample Pack</a>
+                </div>
+
+                <div class="col-lg-7 fade-up" style="transition-delay: 0.1s;">
+                    <div class="glass-card p-4 text-center">
+                        <div class="p-4 bg-primary-dark rounded border border-secondary">
+                            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=700&q=80" class="img-fluid rounded border border-secondary" alt="Custom Garment Preview" style="max-height: 380px; object-fit: cover;">
+                            <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top border-secondary">
+                                <span class="text-secondary small"><i class="bi bi-check-circle-fill text-primary-accent me-1"></i> 300 DPI Vector Vector Print</span>
+                                <span class="fw-bold text-primary-accent">$8.50 Base Price</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW UNIQUE SECTION 2 (HOME): AUTOMATED PRODUCTION & GLOBAL SHIPPING TIMELINE -->
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5 fade-up">
+                <span class="eyebrow-label">AUTOMATED FULFILLMENT PULSE</span>
+                <h2 class="display-6 mt-1">From Click to Customer Door in 48 Hours</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6 fade-up">
+                    <div class="glass-card h-100 p-4 border-start border-primary" style="border-start-width: 4px !important;">
+                        <span class="badge bg-primary-accent text-white mb-3">HOUR 00</span>
+                        <h4>1. Order Auto-Sync</h4>
+                        <p class="text-secondary small mb-0">Customer orders from your store; order automatically syncs to our print queue via API.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 fade-up" style="transition-delay: 0.1s;">
+                    <div class="glass-card h-100 p-4 border-start border-primary" style="border-start-width: 4px !important;">
+                        <span class="badge bg-primary-accent text-white mb-3">HOUR 12</span>
+                        <h4>2. DTG Precision Print</h4>
+                        <p class="text-secondary small mb-0">High-speed DTG printers apply eco-friendly water-based inks onto premium blank garments.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 fade-up" style="transition-delay: 0.2s;">
+                    <div class="glass-card h-100 p-4 border-start border-primary" style="border-start-width: 4px !important;">
+                        <span class="badge bg-primary-accent text-white mb-3">HOUR 24</span>
+                        <h4>3. Quality & Pack-In</h4>
+                        <p class="text-secondary small mb-0">Garment undergoes heat-cure wash testing, custom neck label attachment, and eco mailer packing.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 fade-up" style="transition-delay: 0.3s;">
+                    <div class="glass-card h-100 p-4 border-start border-primary" style="border-start-width: 4px !important;">
+                        <span class="badge bg-primary-accent text-white mb-3">HOUR 48</span>
+                        <h4>4. Global Express Dispatch</h4>
+                        <p class="text-secondary small mb-0">Package is handed to shipping carriers with automated white-label tracking sent to your customer.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW UNIQUE SECTION 3 (HOME): CREATOR PROFIT MARGIN CALCULATOR -->
+    <section class="py-5 bg-secondary-dark border-top border-secondary">
+        <div class="container py-5">
+            <div class="glass-card p-4 p-md-5">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 fade-up">
+                        <span class="eyebrow-label">PROFIT MARGIN CALCULATOR</span>
+                        <h2 class="display-6 mt-1 mb-3">Calculate Your Monthly Creator Revenue</h2>
+                        <p class="text-secondary mb-4">Set your own retail prices and keep 100% of the margin above our low base production costs.</p>
+
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-secondary small fw-bold">ESTIMATED MONTHLY SALES VOLUME</span>
+                                <span class="text-primary-accent fw-bold fs-5"><span id="salesVolText">250</span> Units</span>
+                            </div>
+                            <input type="range" class="form-range" id="salesRange" min="10" max="1000" step="10" value="250" oninput="document.getElementById('salesVolText').innerText = this.value; document.getElementById('calcProfit').innerText = '$' + (this.value * 17.5).toLocaleString();">
+                        </div>
+
+                        <div class="p-3 bg-primary-dark rounded border border-secondary d-flex justify-content-between align-items-center">
+                            <div>
+                                <small class="text-secondary d-block">Retail Price: $26.00 | Base Cost: $8.50</small>
+                                <span class="fw-bold">Net Profit Per Item: <span class="text-primary-accent">$17.50</span></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 fade-up text-center" style="transition-delay: 0.1s;">
+                        <div class="p-5 bg-primary-dark rounded border border-secondary">
+                            <small class="text-secondary text-uppercase tracking-wide fw-bold d-block mb-2">ESTIMATED MONTHLY NET PROFIT</small>
+                            <h1 class="display-2 text-primary-accent fw-bold mb-3" id="calcProfit">$4,375</h1>
+                            <p class="text-secondary small mb-4">Payouts deposited directly into your bank account every Monday.</p>
+                            <a href="register.html" class="btn btn-primary-orange btn-lg px-5 py-3 fw-bold">Open Creator Store Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW UNIQUE SECTION 4 (HOME): LIVE CREATOR REVIEWS & DESIGN PROOF SHOWCASE -->
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="d-flex justify-content-between align-items-end mb-5 fade-up">
+                <div>
+                    <span class="eyebrow-label">REAL CREATOR PROOF</span>
+                    <h2 class="display-6 mt-1 mb-0">Trusted by Over 10,000 Independent Brands</h2>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                    <span class="text-warning fs-5"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span>
+                    <span class="fw-bold text-white ms-1">4.9 / 5.0 Rating</span>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Review Card 1 -->
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <div class="glass-card p-4 h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="badge bg-secondary text-primary-accent border border-secondary"><i class="bi bi-patch-check-fill me-1"></i> VERIFIED SELLER</span>
+                                <span class="text-warning small"><i class="bi bi-star-fill"></i> 5.0</span>
+                            </div>
+                            <p class="text-secondary mb-4">"The 240 GSM heavy cotton blanks feel like high-end luxury fashion garments. Our initial streetwear drop sold out 500 units in under 4 hours."</p>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 pt-3 border-top border-secondary">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" class="rounded-circle border border-primary p-1" style="width: 48px; height: 48px; object-fit: cover;" alt="Creator">
+                            <div>
+                                <h6 class="mb-0 text-white">Maya Lin</h6>
+                                <small class="text-secondary">Founder, KAIJU Streetwear</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review Card 2 -->
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.1s;">
+                    <div class="glass-card p-4 h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="badge bg-secondary text-primary-accent border border-secondary"><i class="bi bi-patch-check-fill me-1"></i> VERIFIED SELLER</span>
+                                <span class="text-warning small"><i class="bi bi-star-fill"></i> 5.0</span>
+                            </div>
+                            <p class="text-secondary mb-4">"No setup fees or storage hassle. We connected our Shopify store in 1 click and ceramic mugs arrived to our YouTube community in under 3 days."</p>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 pt-3 border-top border-secondary">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" class="rounded-circle border border-primary p-1" style="width: 48px; height: 48px; object-fit: cover;" alt="Creator">
+                            <div>
+                                <h6 class="mb-0 text-white">Jordan Hayes</h6>
+                                <small class="text-secondary">Creator, DevFuel Studio</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review Card 3 -->
+                <div class="col-lg-4 col-md-6 fade-up" style="transition-delay: 0.2s;">
+                    <div class="glass-card p-4 h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="badge bg-secondary text-primary-accent border border-secondary"><i class="bi bi-patch-check-fill me-1"></i> VERIFIED SELLER</span>
+                                <span class="text-warning small"><i class="bi bi-star-fill"></i> 5.0</span>
+                            </div>
+                            <p class="text-secondary mb-4">"Oeko-Tex water-based inks and zero plastic packaging aligned 100% with our eco brand values. Our customers praise the print feel constantly."</p>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 pt-3 border-top border-secondary">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" class="rounded-circle border border-primary p-1" style="width: 48px; height: 48px; object-fit: cover;" alt="Creator">
+                            <div>
+                                <h6 class="mb-0 text-white">Liam Thorne</h6>
+                                <small class="text-secondary">Owner, Botanical Studio</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-secondary-dark border-top border-secondary">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand mb-4 d-inline-flex" href="index.html">
+                        <i class="bi bi-printer-fill"></i>
+                        <span>Print<span class="text-primary-accent">Craft</span></span>
+                    </a>
+                    <p class="text-secondary mb-4">PrintCraft is a premium print-on-demand custom merchandise store empowering creators, artists, and e-commerce stores to design and sell custom t-shirts, ceramic mugs, and tote bags.</p>
+                    <!-- Social Media Icons -->
+                    <div class="d-flex align-items-center gap-2 mt-3">
+                        <a href="https://instagram.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="https://youtube.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="https://twitter.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="X (Twitter)"><i class="bi bi-twitter-x"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="btn btn-secondary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;" title="Facebook"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-4">Products</h5>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-2"><a href="services.html" class="text-secondary">Custom T-Shirts</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-secondary">Ceramic Mugs</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-4">Creator Hub</h5>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-2"><a href="dashboard.html" class="text-secondary">Seller Dashboard</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h5 class="mb-4">Newsletter</h5>
+                    <form class="d-flex gap-2 mb-3">
+                        <input type="email" class="form-control form-control-glass" placeholder="Enter your email">
+                        <button class="btn btn-primary-orange" type="button">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-top border-secondary mt-5 pt-4 text-center">
+                <p class="text-secondary small mb-0">&copy; 2026 PrintCraft Merchandise Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
