@@ -29,10 +29,13 @@
         <aside class="sidebar-glass p-3 d-flex flex-column justify-content-between" id="sidebar" style="width: 280px; height: 100vh; position: sticky; top: 0; border-right: 1px solid var(--border-color); background: var(--secondary-bg);">
             <div>
                 <!-- Brand -->
-                <a class="navbar-brand d-flex align-items-center gap-2 mb-4 px-2" href="index.html">
-                    <i class="bi bi-printer-fill text-primary-accent fs-3"></i>
-                    <span class="fs-4 fw-bold">Print<span class="text-primary-accent">Craft</span></span>
-                </a>
+                <div class="d-flex justify-content-between align-items-center mb-4 px-2">
+                    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                        <i class="bi bi-printer-fill text-primary-accent fs-3"></i>
+                        <span class="fs-4 fw-bold">Print<span class="text-primary-accent">Craft</span></span>
+                    </a>
+                    <button class="btn text-secondary d-xl-none" id="sidebarClose" style="padding: 0; font-size: 1.5rem;" title="Close Navigation Menu"><i class="bi bi-x-lg"></i></button>
+                </div>
                 
                 <!-- Nav Links -->
                 <ul class="nav nav-pills flex-column gap-2" id="dashboardTabs" role="tablist">
@@ -66,19 +69,17 @@
             
             <!-- Bottom Controls -->
             <div class="border-top border-secondary pt-3">
-                <div class="d-flex align-items-center justify-content-between mb-3 px-2">
-                    <div class="d-flex align-items-center gap-2">
-                        <img src="https://ui-avatars.com/api/?name=Creator+Store&background=FF5A36&color=fff" class="rounded-circle" width="36" alt="Store Avatar">
-                        <div class="lh-1">
-                            <small class="d-block text-white fw-bold">UrbanThread Store</small>
-                            <small class="text-secondary" style="font-size: 0.75rem;">Pro Merchant</small>
-                        </div>
-                    </div>
+                <div class="mb-3">
+                    <a href="index.html" class="btn btn-outline-danger w-100 py-2 d-flex align-items-center justify-content-center gap-2" title="Exit to Storefront">
+                        <i class="bi bi-box-arrow-right"></i> Exit to Storefront
+                    </a>
                 </div>
-                <div class="d-flex gap-2">
-                    <button id="rtlToggle" class="btn btn-secondary-custom btn-sm flex-grow-1">RTL</button>
-                    <button id="themeToggle" class="btn btn-secondary-custom btn-sm flex-grow-1"><i class="bi bi-sun"></i></button>
-                    <a href="index.html" class="btn btn-outline-danger btn-sm" title="Exit to Storefront"><i class="bi bi-box-arrow-right"></i></a>
+                <div class="d-flex align-items-center gap-2 px-2">
+                    <img src="https://ui-avatars.com/api/?name=Creator+Store&background=FF5A36&color=fff" class="rounded-circle" width="36" alt="Store Avatar">
+                    <div class="lh-1">
+                        <small class="d-block text-white fw-bold">UrbanThread Store</small>
+                        <small class="text-secondary" style="font-size: 0.75rem;">Pro Merchant</small>
+                    </div>
                 </div>
             </div>
         </aside>
@@ -87,14 +88,14 @@
         <main class="flex-grow-1 p-4 overflow-auto" style="height: 100vh;">
             
             <!-- Top Bar -->
-            <header class="d-flex justify-content-between align-items-center mb-4 pb-3 border-bottom border-secondary">
+            <header class="d-flex justify-content-between align-items-center mb-4 pb-3 border-bottom border-secondary dashboard-header">
                 <div class="d-flex align-items-center gap-3">
                     <button class="btn btn-secondary-custom d-xl-none" id="sidebarToggle"><i class="bi bi-list fs-4"></i></button>
                     <h3 class="fw-bold mb-0">Seller Dashboard</h3>
                 </div>
-                <div class="d-flex align-items-center gap-3">
-                    <a href="contact.html" class="btn btn-secondary-custom btn-sm"><i class="bi bi-cart-plus me-1"></i> Order Samples</a>
-                    <button class="btn btn-primary-orange btn-sm" onclick="document.getElementById('tab-upload').click()"><i class="bi bi-plus-lg me-1"></i> Create Listing</button>
+                <div class="d-flex align-items-center gap-2">
+                    <button id="rtlToggle" class="btn btn-secondary-custom btn-sm fw-bold px-3" style="height: 38px;" title="Toggle RTL">RTL</button>
+                    <button id="themeToggle" class="btn btn-secondary-custom btn-sm" style="width: 38px; height: 38px;" title="Toggle Theme"><i class="bi bi-sun"></i></button>
                 </div>
             </header>
 
@@ -209,7 +210,7 @@
                     <div class="glass-card p-4">
                         <h4 class="fw-bold mb-3"><i class="bi bi-bag-check text-primary-accent me-2"></i>Active Product Catalog</h4>
                         <div class="table-responsive">
-                            <table class="table table-dark table-hover bg-transparent align-middle mb-0">
+                            <table class="table table-theme table-hover bg-transparent align-middle mb-0">
                                 <thead>
                                     <tr class="text-secondary border-secondary">
                                         <th>Product Title</th>
@@ -248,7 +249,7 @@
                     <div class="glass-card p-4">
                         <h4 class="fw-bold mb-3"><i class="bi bi-box-seam text-primary-accent me-2"></i>Customer Orders</h4>
                         <div class="table-responsive">
-                            <table class="table table-dark table-hover bg-transparent align-middle mb-0">
+                            <table class="table table-theme table-hover bg-transparent align-middle mb-0">
                                 <thead>
                                     <tr class="text-secondary border-secondary">
                                         <th>Order ID</th>

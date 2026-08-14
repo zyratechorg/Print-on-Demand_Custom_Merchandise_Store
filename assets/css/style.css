@@ -146,6 +146,7 @@ p, .lead {
 
 /* Text & Border Helpers */
 .text-primary-accent { color: var(--primary-accent) !important; }
+.bg-primary-accent { background-color: var(--primary-accent) !important; }
 .text-secondary { color: var(--text-secondary) !important; }
 
 .border-theme,
@@ -230,10 +231,15 @@ a:hover {
     width: 70%;
 }
 
+.nav-pills .nav-link.active {
+    color: #FFFFFF !important;
+    background-color: var(--primary-accent) !important;
+}
+
 .navbar-toggler {
     padding: 0.4rem 0.6rem;
     border-radius: 8px;
-    color: var(--text-primary);
+    color: var(--text-primary) !important;
 }
 
 /* Buttons — Primary & Secondary Accent */
@@ -454,9 +460,20 @@ a:hover {
 .hero-contact-collab {
     position: relative;
     padding: 5rem 0 4rem;
-    min-height: 80vh;
     display: flex;
     align-items: center;
+}
+
+@media (min-width: 1200px) {
+    .hero-creative-workshop,
+    .hero-design-journey,
+    .hero-editorial-about,
+    .hero-service-orbit,
+    .hero-blog-magazine,
+    .hero-pricing-stacked,
+    .hero-contact-collab {
+        min-height: 80vh;
+    }
 }
 
 /* Journey Stages Grid for Home 2 */
@@ -487,6 +504,10 @@ a:hover {
     transform: translateY(-6px);
     border-color: var(--primary-accent);
     box-shadow: 0 14px 35px rgba(255, 90, 54, 0.18);
+}
+
+.journey-stage-card.active h4 {
+    color: var(--text-primary) !important;
 }
 
 .journey-stage-img {
@@ -603,6 +624,11 @@ a:hover {
     margin-bottom: 2.5rem;
 }
 
+.timeline-item .badge {
+    background-color: var(--primary-accent) !important;
+    color: var(--pure-white) !important;
+}
+
 .timeline-item::before {
     content: '';
     position: absolute;
@@ -650,6 +676,17 @@ a:hover {
     border-top: 1px solid var(--border-color);
     padding: 4rem 0 2rem;
     margin-top: auto;
+}
+
+.footer-link {
+    color: var(--text-secondary) !important;
+    transition: color 0.25s ease, transform 0.25s ease;
+    display: inline-block;
+}
+
+.footer-link:hover {
+    color: var(--primary-accent) !important;
+    transform: translateX(4px);
 }
 
 .social-icon {
@@ -705,7 +742,7 @@ a:hover {
 }
 
 .form-control-glass {
-    background: var(--card-bg);
+    background-color: var(--card-bg);
     border: 1px solid var(--border-color);
     color: var(--text-primary);
     border-radius: 8px;
@@ -714,14 +751,34 @@ a:hover {
 }
 
 .form-control-glass:focus {
-    background: var(--card-bg);
+    background-color: var(--card-bg);
     border-color: var(--primary-accent);
     box-shadow: 0 0 0 0.2rem rgba(255, 90, 54, 0.15);
     color: var(--text-primary);
 }
 
+/* Custom dropdown arrow for form-select */
+.form-select.form-control-glass {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23737373' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") !important;
+    background-repeat: no-repeat !important;
+    background-position: right 1rem center !important;
+    background-size: 16px 12px !important;
+    padding-right: 2.5rem !important;
+}
+
+[data-theme="dark"] .form-select.form-control-glass {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23ffffff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") !important;
+}
+
 .form-control-glass::placeholder {
     color: var(--text-secondary);
+}
+
+.form-control-glass:disabled {
+    background-color: var(--primary-bg) !important;
+    color: var(--text-secondary) !important;
+    border-color: var(--border-color) !important;
+    opacity: 0.7;
 }
 
 /* Auth Page Controls */
@@ -737,6 +794,13 @@ a:hover {
         z-index: 1035;
         margin-bottom: 0 !important;
     }
+}
+
+/* Glass Card Badges styling for high contrast in all themes */
+.glass-card .badge.bg-secondary {
+    background-color: rgba(255, 90, 54, 0.12) !important;
+    color: var(--primary-accent) !important;
+    border: 1px solid rgba(255, 90, 54, 0.2) !important;
 }
 
 /* Responsive Overrides */
@@ -773,4 +837,86 @@ a:hover {
     .eyebrow-label {
         justify-content: center;
     }
+}
+
+/* Pricing Page Comparison Table Row Borders */
+.table-dark {
+    --bs-table-border-color: rgba(255, 255, 255, 0.12) !important;
+    border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+/* Dashboard Theme-Aware Tables */
+.table-theme {
+    color: var(--text-primary) !important;
+}
+
+.table-theme th, .table-theme td {
+    border-color: var(--border-color) !important;
+    color: var(--text-primary) !important;
+}
+
+.table-theme thead th {
+    color: var(--text-secondary) !important;
+}
+
+.table-theme.table-hover tbody tr:hover {
+    background-color: rgba(255, 90, 54, 0.05) !important;
+}
+
+/* Custom Form Checkbox Styling */
+.form-check-input:checked {
+    background-color: var(--primary-accent) !important;
+    border-color: var(--primary-accent) !important;
+}
+
+.form-check-input:focus {
+    border-color: var(--primary-accent) !important;
+    box-shadow: 0 0 0 0.2rem rgba(255, 90, 54, 0.15) !important;
+}
+
+/* Hero Journey Overlay Badge on Mobile */
+@media (max-width: 991.98px) {
+    .hero-journey-badge {
+        position: static !important;
+        margin: 1rem 0 0 0 !important;
+    }
+}
+
+/* Dashboard Sidebar Mobile/Tablet Layout and Animation */
+@media (max-width: 1199.98px) {
+    .sidebar-glass {
+        position: fixed !important;
+        top: 0;
+        bottom: 0;
+        left: -280px;
+        z-index: 1040;
+        transition: left 0.3s ease;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    }
+    .sidebar-glass.show {
+        left: 0;
+    }
+
+    [dir="rtl"] .sidebar-glass {
+        left: auto !important;
+        right: -280px;
+        transition: right 0.3s ease;
+    }
+    [dir="rtl"] .sidebar-glass.show {
+        right: 0;
+    }
+}
+
+/* Dashboard Sticky Header */
+.dashboard-header {
+    position: sticky;
+    top: -1.5rem; /* Offsets the p-4 padding of the main container */
+    z-index: 1030;
+    background-color: var(--primary-bg);
+    margin-top: -1.5rem; /* Merges the header into the top padding area */
+    padding-top: 1.5rem; /* Restores top spacing inside the header */
+    margin-left: -1.5rem; /* Merges left side to edge */
+    margin-right: -1.5rem; /* Merges right side to edge */
+    padding-left: 1.5rem; /* Restores content alignment */
+    padding-right: 1.5rem; /* Restores content alignment */
 }

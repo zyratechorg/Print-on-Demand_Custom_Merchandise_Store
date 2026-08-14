@@ -69,3 +69,41 @@ body[dir="rtl"] {
     padding-right: 0.85rem !important;
     padding-left: 2.75rem !important;
 }
+
+/* RTL English Direction Corrections for Hero Sections */
+[dir="rtl"] .hero-creative-workshop h1,
+[dir="rtl"] .hero-creative-workshop p,
+[dir="rtl"] .hero-design-journey h1,
+[dir="rtl"] .hero-design-journey p,
+[dir="rtl"] .hero-design-journey h6,
+[dir="rtl"] .hero-design-journey small,
+[dir="rtl"] .journey-stages h4,
+[dir="rtl"] .journey-stages p {
+    direction: ltr;
+    text-align: right;
+}
+
+[dir="rtl"] .hero-creative-workshop .btn,
+[dir="rtl"] .hero-design-journey .btn {
+    direction: ltr;
+}
+
+/* RTL Timeline Styling */
+[dir="rtl"] .timeline-track {
+    padding-left: 0;
+    padding-right: 2rem;
+    border-left: none;
+    border-right: 2px dashed var(--border-color);
+}
+
+[dir="rtl"] .timeline-item::before {
+    left: auto;
+    right: -2.4rem;
+}
+
+[dir="rtl"] .timeline-item h4,
+[dir="rtl"] .timeline-item p,
+[dir="rtl"] .timeline-item .badge {
+    direction: ltr;
+    text-align: right;
+}
