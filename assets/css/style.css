@@ -512,8 +512,9 @@ a:hover {
 
 .journey-stage-img {
     width: 100%;
-    height: 220px;
+    aspect-ratio: 2 / 1;
     object-fit: cover;
+    object-position: top center;
     border-radius: 12px;
     margin-top: 1rem;
     border: 1px solid var(--border-color);
@@ -848,15 +849,22 @@ a:hover {
 /* Dashboard Theme-Aware Tables */
 .table-theme {
     color: var(--text-primary) !important;
+    background-color: transparent !important;
+    --bs-table-bg: transparent !important;
+    --bs-table-color: var(--text-primary) !important;
+    --bs-table-hover-color: var(--text-primary) !important;
+    --bs-table-hover-bg: rgba(255, 90, 54, 0.08) !important;
 }
 
 .table-theme th, .table-theme td {
+    background-color: transparent !important;
     border-color: var(--border-color) !important;
     color: var(--text-primary) !important;
 }
 
 .table-theme thead th {
     color: var(--text-secondary) !important;
+    background-color: transparent !important;
 }
 
 .table-theme.table-hover tbody tr:hover {
@@ -919,4 +927,33 @@ a:hover {
     margin-right: -1.5rem; /* Merges right side to edge */
     padding-left: 1.5rem; /* Restores content alignment */
     padding-right: 1.5rem; /* Restores content alignment */
+}
+
+/* Blog Category Chips Mobile Layout */
+@media (max-width: 575.98px) {
+    .blog-category-chips {
+        display: grid !important;
+        grid-template-columns: repeat(3, 1fr) !important;
+        gap: 0.5rem !important;
+        overflow-x: visible !important;
+        padding: 0.5rem 0 !important;
+    }
+    
+    .blog-category-chips span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 !important;
+        font-size: 0.75rem;
+    }
+    
+    .blog-category-chips .btn {
+        width: 100% !important;
+        padding-left: 0.25rem !important;
+        padding-right: 0.25rem !important;
+        font-size: 0.75rem !important;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        overflow: hidden;
+    }
 }

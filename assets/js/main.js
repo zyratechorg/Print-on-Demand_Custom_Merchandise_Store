@@ -64,6 +64,17 @@ document.addEventListener('DOMContentLoaded', () => {
             sidebar.classList.remove('show');
         });
     }
+    // Auto-close sidebar on mobile/tablet when a link is clicked
+    if (sidebar) {
+        const sidebarLinks = sidebar.querySelectorAll('.nav-link');
+        sidebarLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth < 1200) {
+                    sidebar.classList.remove('show');
+                }
+            });
+        });
+    }
 
     // --- Mobile Menu Scroll Lock ---
     const navbarNav = document.getElementById('navbarNav');
