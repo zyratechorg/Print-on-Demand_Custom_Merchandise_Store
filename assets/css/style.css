@@ -822,6 +822,21 @@ a:hover {
         padding: 1rem;
         box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
     }
+    
+    /* Place Seller Login button below the icon controls in a single full-width line on mobile */
+    .navbar-glass .navbar-collapse .d-flex.align-items-center {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+    .navbar-glass .navbar-collapse .d-flex.align-items-center a[href="login.html"],
+    .navbar-glass .navbar-collapse .d-flex.align-items-center .btn-primary-orange {
+        width: 100% !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        margin-top: 0.5rem;
+        text-align: center;
+        justify-content: center;
+    }
 }
 
 @media (max-width: 768px) {

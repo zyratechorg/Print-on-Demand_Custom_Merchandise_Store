@@ -4,6 +4,31 @@ body[dir="rtl"] {
     text-align: right;
 }
 
+/* Bootstrap Utility Overrides for RTL */
+[dir="rtl"] .text-start,
+[dir="rtl"] .text-lg-start,
+[dir="rtl"] .text-md-start,
+[dir="rtl"] .text-sm-start {
+    text-align: right !important;
+}
+
+[dir="rtl"] .text-end,
+[dir="rtl"] .text-lg-end,
+[dir="rtl"] .text-md-end,
+[dir="rtl"] .text-sm-end {
+    text-align: left !important;
+}
+
+[dir="rtl"] .start-0 {
+    right: 0 !important;
+    left: auto !important;
+}
+
+[dir="rtl"] .end-0 {
+    left: 0 !important;
+    right: auto !important;
+}
+
 [dir="rtl"] .sidebar-link i {
     margin-right: 0;
     margin-left: 1rem;
@@ -38,13 +63,17 @@ body[dir="rtl"] {
     padding-right: 1rem !important;
 }
 
-[dir="rtl"] .me-2, [dir="rtl"] .me-3, [dir="rtl"] .me-4 {
-    margin-right: 0 !important;
-}
+[dir="rtl"] .me-1 { margin-right: 0 !important; margin-left: 0.25rem !important; }
+[dir="rtl"] .me-2 { margin-right: 0 !important; margin-left: 0.5rem !important; }
+[dir="rtl"] .me-3 { margin-right: 0 !important; margin-left: 1rem !important; }
+[dir="rtl"] .me-4 { margin-right: 0 !important; margin-left: 1.5rem !important; }
+[dir="rtl"] .me-5 { margin-right: 0 !important; margin-left: 3rem !important; }
 
-[dir="rtl"] .ms-2, [dir="rtl"] .ms-3, [dir="rtl"] .ms-4 {
-    margin-left: 0 !important;
-}
+[dir="rtl"] .ms-1 { margin-left: 0 !important; margin-right: 0.25rem !important; }
+[dir="rtl"] .ms-2 { margin-left: 0 !important; margin-right: 0.5rem !important; }
+[dir="rtl"] .ms-3 { margin-left: 0 !important; margin-right: 1rem !important; }
+[dir="rtl"] .ms-4 { margin-left: 0 !important; margin-right: 1.5rem !important; }
+[dir="rtl"] .ms-5 { margin-left: 0 !important; margin-right: 3rem !important; }
 
 [dir="rtl"] .float-end {
     float: left !important;
@@ -70,6 +99,22 @@ body[dir="rtl"] {
     padding-left: 2.75rem !important;
 }
 
+/* RTL Tag Line (Eyebrow Label) and Button Alignment */
+[dir="rtl"] .eyebrow-label {
+    direction: ltr;
+    text-align: right;
+    justify-content: flex-end;
+}
+
+[dir="rtl"] .btn {
+    text-align: right;
+}
+
+[dir="rtl"] .btn .bi-arrow-right {
+    transform: scaleX(-1);
+    display: inline-block;
+}
+
 /* RTL English Direction Corrections for Hero Sections */
 [dir="rtl"] .hero-creative-workshop h1,
 [dir="rtl"] .hero-creative-workshop p,
@@ -78,7 +123,9 @@ body[dir="rtl"] {
 [dir="rtl"] .hero-design-journey h6,
 [dir="rtl"] .hero-design-journey small,
 [dir="rtl"] .journey-stages h4,
-[dir="rtl"] .journey-stages p {
+[dir="rtl"] .journey-stages p,
+[dir="rtl"] .hero-design-journey .eyebrow-label,
+[dir="rtl"] .hero-creative-workshop .eyebrow-label {
     direction: ltr;
     text-align: right;
 }
@@ -120,3 +167,4 @@ body[dir="rtl"] {
     margin-left: 0 !important;
     margin-right: -1.5em !important;
 }
+
